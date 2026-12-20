@@ -21,6 +21,8 @@ def horizonte():
         out.append(f"{h['ano']}: {h['titulo']}")
         for quem, oque, _ in h["previsoes"]:
             out.append(f"  previsão · {quem}: {oque}")
+        if h.get("leitura"):
+            out.append(f"  {h['leitura']}")
         out.append(f"  você: {h['voce']}")
         for nome, url in h["inema"]:
             out.append(f"  INEMA · {nome}: {url}")
@@ -115,6 +117,8 @@ def markdown():
         out.append(f"### {h['ano']}: {h['titulo']}")
         for quem, oque, url in h["previsoes"]:
             out.append(f"- Previsão de {quem}: {oque} ([ver]({url}))")
+        if h.get("leitura"):
+            out.append(f"- {h['leitura']}")
         out.append(f"- **Você:** {h['voce']}")
         for nome, url in h["inema"]:
             out.append(f"- INEMA: [{nome}]({url})")

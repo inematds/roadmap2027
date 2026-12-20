@@ -46,7 +46,8 @@ A ligação ano → nível AL é leitura do INEMA; 2027 e AL6 são hipótese.
 - INEMA: [Alerta IA 2028: a IA que melhora a si mesma](https://inematds.github.io/ia2028alerta/)
 
 ### 2030: As profissões de quem comanda a IA
-- Previsão de Bill Gates, entrevista ao Decoder (The Verge): uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores: 2030 é o começo, não o fim ([ver](https://inematds.github.io/revolucao-2-20/guia/))
+- Previsão de Bill Gates, entrevista ao Decoder (The Verge): uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores ([ver](https://inematds.github.io/revolucao-2-20/guia/))
+- Leitura do INEMA: 2030 fica no começo dessa transição, não no fim.
 - **Você:** Ter um papel que a IA não ocupa sozinha: decidir, conferir, ensinar e responder pelo resultado.
 - INEMA: [Profissional 2030: consultor, auditor, mentor e treinador de IA](https://inematds.github.io/profissional-2030/)
 - INEMA: [PHA 2030: preparar pessoas e empresas para adotar IA](https://inematds.github.io/pha2030-aula/)
