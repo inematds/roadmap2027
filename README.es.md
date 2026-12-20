@@ -1,6 +1,6 @@
 # Roadmap 2027 — de la conversación a la acción
 
-[![Roadmap 2027: ¿todavía solo conversas con la IA?](guia/assets/banner.jpg)](https://inematds.github.io/roadmap2027/guia/)
+[![Roadmap 2027: ¿todavía solo conversas con la IA?](guia/assets/banner-es.jpg)](https://inematds.github.io/roadmap2027/guia/es/)
 
 **🇪🇸 [Español](README.es.md) · 🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md)**
 
@@ -24,7 +24,7 @@ Cada fase tiene fecha y fuente en [LINHA.md](LINHA.md). El año indicado es aque
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://inematds.github.io/roadmap2027/guia/**
+Guía completa (página de presentación + paso a paso): **https://inematds.github.io/roadmap2027/guia/es/**
 
 ## 🛠️ Construir desde cero
 

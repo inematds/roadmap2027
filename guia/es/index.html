@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap 2027 — ¿en qué año de la IA te quedaste?</title>
+<meta name="description" content="¿Todavía solo conversas con la IA? Ya puede trabajar y manejar la computadora por ti. Con 7 preguntas, descubre en qué año de la IA te quedaste y cuál es tu próximo paso.">
+<meta property="og:title" content="Roadmap 2027: ¿todavía solo conversas con la IA?">
+<meta property="og:description" content="7 preguntas de sí o no: tu año de la IA, tu próximo paso y hacia dónde vamos en 2027, 2028 y 2030. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/roadmap2027/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/roadmap2027/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/roadmap2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/roadmap2027/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.curva{margin:22px 0 34px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.curva img{display:block;width:100%;height:auto}
+.curva figcaption{padding:10px 14px;font-size:.9rem;color:var(--mut);background:var(--bg2)}
+.marcos{list-style:none;margin:10px 0 0;padding:0}
+.marcos li{padding:6px 0;border-top:1px solid var(--line);font-size:.97rem}
+.marcos li:first-child{border-top:none}
+.marcos b{font-family:Sora,sans-serif;margin-right:6px}
+.jeito-l .chips{margin-top:12px}
+.jeito-l.hip .scan{border-style:dashed}
+.cz{min-height:200px;display:flex;flex-direction:column;gap:8px;justify-content:center;font-size:.9rem}
+.cz p{margin:0}
+.s1 .bal{max-width:85%;padding:8px 12px;border-radius:14px;border:1px solid var(--line)}
+.s1 .eu{align-self:flex-end;background:var(--card)}
+.s1 .ia{align-self:flex-start;background:var(--bg)}
+.s1 .dots{letter-spacing:.2em}
+.s1 .rod,.s5 .aviso{font:600 .8rem Sora,sans-serif;color:var(--mut);text-align:center}
+.s2 .pecas{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.s2 .pc{padding:6px 10px;border-radius:999px;border:1px dashed var(--dash);font:600 .8rem Sora,sans-serif}
+.s2 .pc.on{border-style:solid;border-color:var(--amb)}
+.s2 .doc{align-self:center;width:62%;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.s2 .doc i{display:block;height:6px;border-radius:3px;background:var(--line)}
+.s2 .doc i.c{width:60%}
+.s3{flex-direction:row;flex-wrap:wrap;align-items:center}
+.s3 .docs{display:flex;flex-direction:column;gap:6px;flex:1 1 40%}
+.s3 .docs span{padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:.82rem}
+.s3 .assist{flex:1 1 40%;padding:16px 10px;text-align:center;border-radius:12px;border:2px solid var(--amb);font:600 .85rem Sora,sans-serif}
+.s3 .bal{flex:1 1 100%;padding:8px 12px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}
+.s4 .pedidoc{font-style:italic}
+.s4 .cod{padding:9px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;gap:5px}
+.s4 .cod i{display:block;height:5px;width:70%;border-radius:3px;background:var(--amb)}
+.s4 .cod i.m{width:50%;margin-left:16px;background:var(--line)}.s4 .cod i.c{width:40%;margin-left:16px;background:var(--mut)}
+.s4 .app{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.s4 .app b{display:block;padding:5px 10px;background:var(--bg2);font:600 .8rem Sora,sans-serif}
+.s4 .app span{display:block;padding:8px 10px;font-size:.82rem}
+.s4 .ok,.s7 .trava{font:600 .85rem Sora,sans-serif}
+.s5 .hora{padding:6px 0 6px 12px;border-left:3px solid var(--line)}
+.s5 .hora.on{border-left-color:var(--amb)}
+.s5 .hora b{font-family:Sora,sans-serif;margin-right:6px}
+.s5 .aviso{padding:8px;border-radius:10px;border:1px solid var(--amb);color:var(--txt)}
+.s6 .tela{position:relative;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 0 14px;height:140px}
+.s6 .barra{display:flex;gap:5px;padding:7px 9px;background:var(--bg2);border-radius:10px 10px 0 0}
+.s6 .barra i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.s6 .campo{margin:14px 14px 10px;padding:6px 9px;border:1px solid var(--line);border-radius:6px;font-size:.82rem}
+.s6 .enviar{margin:0 14px;display:inline-block;padding:5px 12px;border-radius:6px;background:var(--fill);color:var(--tinta);font:600 .8rem Sora,sans-serif}
+.scan .s6 .m{position:absolute;font-size:1.1rem;opacity:0;transform:rotate(-35deg)}
+.scan .s6 .m.cur{opacity:1}
+.s6 .m0{left:70%;top:42px}.s6 .m1{left:52%;top:62px}.s6 .m2{left:62px;top:100px}
+.s6 .pausa{font:600 .85rem Sora,sans-serif;padding:8px;border-radius:10px;border:1px dashed var(--amb)}
+.s7 .obj{padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:.84rem}
+.s7 .ciclo{display:flex;gap:6px;justify-content:center}
+.s7 .ciclo span{padding:5px 10px;border-radius:999px;border:1px solid var(--dash);font:600 .78rem Sora,sans-serif}
+.s7 .resul{padding:8px 10px;border-radius:10px;border:1px dashed var(--amb);font-size:.84rem}
+.quiz{list-style:none;margin:24px 0 0;padding:0}
+.quiz li{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.quiz .qa{font:800 .95rem Sora,sans-serif;color:var(--amb)}
+.quiz p{margin:0}
+.quiz .sn{display:flex;gap:6px}
+.quiz button{min-height:40px;min-width:58px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--txt);font:600 .85rem Sora,sans-serif;cursor:pointer}
+.quiz button.on{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+.resp{margin-top:22px;padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:var(--bg2)}
+.resp p{margin:6px 0}
+.resp .ano{font:800 1.15rem Sora,sans-serif}
+.resp .pulo{font-weight:600}
+.resp .esc{margin-top:12px;font-size:.93rem}
+.horiz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.hz{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:20px}
+.hz-ano{margin:0;font:800 2.4rem/1 Sora,sans-serif;color:var(--amb)}
+.hz h3{margin:8px 0 12px}
+.hz p{margin:10px 0 0}
+.hz .prev{font-size:.95rem}
+.hz .prev span{display:inline-block;margin-right:6px;font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.3em .5em;border-radius:6px;border:1px solid var(--dash)}
+.hz .lk{margin:12px 0 0;padding-left:18px;font-size:.93rem}
+.hz .lk li{margin:4px 0}
+@media (max-width:860px){.horiz{grid-template-columns:1fr}.quiz li{grid-template-columns:1fr;gap:8px}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🧭 Roadmap 2027</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">La línea de tiempo</a><a href="#meuano">Tu año</a><a href="#horizonte">2027–2030</a><a href="#comecar">En la práctica</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Roadmap 2027</span> <span class="esp">en qué año de la IA te quedaste</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">¿Aún solo conversas?</span> <span class="l">La IA ya puede usar tu PC.</span> <span class="l">Mira dónde te quedaste.</span></span>
+</h1>
+<p class="lead">En cuatro años, la IA pasó de responder preguntas a trabajar y usar la computadora por ti. Con 7 preguntas de sí o no, Roadmap 2027 te muestra en qué año de la IA te quedaste y cuál es tu próximo paso.</p>
+</div>
+<figure class="f2"><img alt="Banner de Roadmap 2027: de la conversación a la acción. La IA responde, produce, aprende, construye, trabaja y maneja la computadora. En 2027, resuelve sola." height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+<a class="btn ghost" href="#meuano">Responder las 7 preguntas</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis, sin registrarte y sin programar.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Responde las 7 preguntas en esta página. No se envía nada.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>12 hitos con fecha y fuente, del 30 de noviembre de 2022 al 14 de diciembre de 2026.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Mano robótica de metal presionando una tecla roja y brillante de un teclado" height="618" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Quieres ir más allá de conversar con la IA y saber qué paso dar para que trabaje por ti.</strong> Este kit gratuito incluye tres cosas:</p>
+<ul class="tres-j">
+<li>lo que hicimos: de 2022 a diciembre de 2026, qué instrucciones se le daban a la IA en cada etapa y cuándo ocurrieron los avances más importantes;</li>
+<li>las 7 preguntas: tu "año de la IA", el siguiente paso y el proyecto de INEMA para esa etapa;</li>
+<li>hacia dónde vamos: 2027, 2028 y 2030, con las predicciones, quién las hizo y cuándo.</li>
+</ul>
+<p class="mut">Responde aquí en la página o pega la instrucción en la IA que ya usas. Si usas la terminal, encontrarás la misma prueba en el kit de GitHub.</p>
+<h2 style="margin-top:44px">Qué es el "año de la IA"</h2>
+<p class="sub">Es el año en que el mundo empezó a hacer lo que hoy haces con la IA. Cada etapa lleva el año en que se hizo popular. La fecha de lanzamiento puede ser anterior. Estamos en diciembre de 2026: la IA ya puede ver la pantalla, hacer clic y escribir por ti.</p>
+
+<p class="analogia"><b>Como en el día a día:</b> piensa en el celular. Hay quienes todavía lo usan solo para llamar y mandar mensajes. Otros pagan cuentas, piden comida y solicitan viajes desde el celular. El aparato es el mismo. Lo que cambia es el año en que cada quien se quedó.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Mujer en el escritorio de la oficina, con el celular en la mano, conversando con una IA" class="quem-img" height="507" loading="lazy" src="../assets/quem-conversa.jpg" width="760"/>
+<h3>Solo conversas con la IA</h3>
+<p>Preguntas, lees la respuesta, copias y pegas. Funciona, pero sigues haciendo todo el trabajo.</p>
+<p class="usa">Usa: la línea de tiempo de 2022 a 2024 y las 7 preguntas</p></article>
+<article class="pub"><img alt="Hombre de pelo canoso en el mostrador de una tienda, con la laptop abierta y unos papeles al lado" class="quem-img" height="507" loading="lazy" src="../assets/quem-produz.jpg" width="760"/>
+<h3>Ya creas cosas con la IA, pero haces el resto a mano</h3>
+<p>Los textos, las imágenes y las hojas de cálculo salen rápido. Aun así, te toca usar el teclado para empezar y terminar cada tarea.</p>
+<p class="usa">Usa: las 7 preguntas y el siguiente paso</p></article>
+<article class="pub"><img alt="Mujer trabajando desde casa, revisando un resultado en la laptop, con monitores al fondo" class="quem-img" height="507" loading="lazy" src="../assets/quem-delega.jpg" width="760"/>
+<h3>Quieres que la IA trabaje por ti</h3>
+<p>Has oído hablar de agentes (IA que trabajan solas), de "Jarvis" y de IA que pueden usar la computadora. Quieres saber por dónde empezar sin poner en riesgo lo que importa.</p>
+<p class="usa">Usa: 2026, diciembre de 2026 y hacia dónde vamos</p></article>
+</div>
+</div></section>
+
+
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner de Roadmap 2027 con seis tarjetas: responde en 2022, produce en 2023, aprende en 2024, construye en 2025, trabaja y opera en 2026, resuelve por tu cuenta en 2027" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>Cómo Roadmap 2027 encuentra tu año en 4 pasos</h2>
+<p class="sub">Lees, respondes y decides. El programa o tu IA hace el cálculo.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Ves lo que hicimos</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Siete fases, de 2022 a 2027, cada una con la instrucción que se le daba a la IA en ese momento: responde, produce, aprende, construye, trabaja, opera y, como hipótesis, resuelve y mejora por tu cuenta.</p></div>
+<p class="porque"><span>Por qué</span> La instrucción muestra lo que la IA ya hacía por quienes estaban al día ese año.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Respondes 7 preguntas de sí o no</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Hay una pregunta por fase sobre lo que ya haces. Puedes responder aquí mismo o con tu IA.</p></div>
+<p class="porque"><span>Por qué</span> Cada pregunta se basa en lo que haces en tu día a día.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>El cálculo indica tu año</h3></header>
+<div class="quem"><span class="tag prog">El programa</span><p>Tu año corresponde a la última fase que ya pones en práctica sin saltarte ninguna anterior. El programa muestra cuántas fases te faltan para llegar a diciembre de 2026 y te avisa si te saltaste alguna.</p></div>
+<div class="quem"><span class="tag ia">La IA</span><p>Con la instrucción, tu IA hace el mismo cálculo y prepara un plan de 4 semanas para que avances una fase.</p></div>
+<p class="porque"><span>Por qué</span> Cada fase se apoya en lo que aprendiste en la anterior.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Das el siguiente paso</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Da un paso concreto con el proyecto gratuito de INEMA para esa fase. En 3 meses, vuelve a responder.</p></div>
+<p class="porque"><span>Por qué</span> Avanzar una fase a la vez te ayuda a mantener el ritmo en el día a día.</p>
+</article>
+</div>
+</div></section>
+
+
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Lo que hicimos</p>
+<h2>De la conversación a la acción: la instrucción de cada época</h2>
+<p class="sub">Cada franja muestra una etapa: qué queríamos, qué hitos la marcaron y cuándo, y qué proyecto hizo INEMA. Los niveles (AL2 a AL5) vienen de Escalera 2028. INEMA asignó un nivel a cada año según su propia interpretación.</p>
+<figure class="curva"><img alt="Gráfico De la conversación a la acción: la curva sube despacio de 2022 a 2025, se dispara en 2026 y sigue con una línea punteada para mostrar la hipótesis de 2027" height="1080" loading="lazy" src="../assets/curva-2022-2027.jpg" width="1920"/><figcaption>La curva sube. La ilustración está fuera de escala y conserva las etiquetas de la primera versión, como "Personaliza" y "Mira y escucha". Las franjas de abajo muestran las etapas oficiales, con sus fechas y fuentes. (en portugués)</figcaption></figure>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Responde</span><button data-btn="" type="button">Pausar</button></div><div class="cz s1"><p class="bal eu" data-at="0">¿Cómo le respondo a un cliente que se quejó por el retraso?</p><p class="bal ia dots" data-at="1">• • •</p><p class="bal ia" data-at="2">Empieza por disculparte y dile cuál es la nueva fecha…</p><p class="rod" data-at="3">Copias, pegas y envías.</p></div></div>
+<div class="jl-txt">
+<p class="num">2022 · nivel AL2</p>
+<h3>"Responde por mí."</h3>
+<p class="bom">Lo que queríamos: conversar con la IA.</p>
+<p>ChatGPT causó sensación: cualquiera podía conversar con la IA. La IA respondía y del resto te encargabas. AL2 significa que la IA te ayuda y tú haces el trabajo.</p>
+<ul class="marcos"><li><b>30 de noviembre de 2022</b> OpenAI lanza ChatGPT (<a href="https://openai.com/index/chatgpt/" target="_blank" rel="noopener">fuente</a>)</li></ul>
+<p class="analogia">Como en el día a día: un mostrador de información. Haces una pregunta, te responden y sigues con el trabajo.</p>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Produce</span><button data-btn="" type="button">Pausar</button></div><div class="cz s2"><div class="pecas"><span class="pc" data-at="0">contexto</span><span class="pc" data-at="1">ejemplo</span><span class="pc" data-at="2">formato</span></div><div class="doc" data-at="3"><b>Publicación lista</b><i></i><i></i><i class="c"></i></div></div></div>
+<div class="jl-txt">
+<p class="num">2023 · nivel AL2</p>
+<h3>"Produce para mí."</h3>
+<p class="bom">Lo que queríamos: producir contenido.</p>
+<p>Lo que causó sensación fue la IA generativa y aprender a darle buenas instrucciones. Con una instrucción clara, la IA podía crear textos, imágenes y hojas de cálculo. Quien aprendió a incluir el contexto, un ejemplo y el formato podía producir contenido en minutos.</p>
+<ul class="marcos"><li><b>14 de marzo de 2023</b> OpenAI lanza GPT-4 (<a href="https://openai.com/index/gpt-4-research/" target="_blank" rel="noopener">fuente</a>)</li><li><b>6 de noviembre de 2023</b> OpenAI anuncia los GPT personalizados (<a href="https://openai.com/index/introducing-gpts/" target="_blank" rel="noopener">fuente</a>)</li></ul>
+<p class="analogia">Como en el día a día: un redactor rápido. Si le das instrucciones claras, te entrega un borrador.</p>
+<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/prompts10x/guia/" target="_blank" rel="noopener">Prompts 10x</a></li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="5"><div class="ctl"><span>Aprende</span><button data-btn="" type="button">Pausar</button></div><div class="cz s3"><div class="docs"><span data-at="0">manual</span><span data-at="1">precios</span><span data-at="2">preguntas de los clientes</span></div><div class="assist" data-at="3">Asistente de la tienda</div><p class="bal ia" data-at="4">"Entregamos en 3 días, como dice el manual."</p></div></div>
+<div class="jl-txt">
+<p class="num">2024 · nivel AL2</p>
+<h3>"Aprende sobre mi negocio."</h3>
+<p class="bom">Lo que queríamos: crear asistentes especializados.</p>
+<p>Causaron sensación los GPT personalizados, el RAG (la IA consulta tus documentos antes de responder) y las automatizaciones. La IA empezó a ver y oír en tiempo real. También surgió MCP, el estándar para conectar la IA con otras herramientas.</p>
+<ul class="marcos"><li><b>10 de enero de 2024</b> Abre la tienda de GPT, llamada GPT Store (<a href="https://openai.com/index/introducing-the-gpt-store/" target="_blank" rel="noopener">fuente</a>)</li><li><b>13 de mayo de 2024</b> GPT-4o: la IA ve y oye en tiempo real (<a href="https://openai.com/index/hello-gpt-4o/" target="_blank" rel="noopener">fuente</a>)</li><li><b>25 de noviembre de 2024</b> Anthropic lanza MCP (<a href="https://www.anthropic.com/news/model-context-protocol" target="_blank" rel="noopener">fuente</a>)</li></ul>
+<p class="analogia">Como en el día a día: el empleado nuevo que leyó el manual de la empresa antes de su primer día.</p>
+<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/nod-n8n/guia/" target="_blank" rel="noopener">Nod, el agente personal de n8n</a></li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Construye</span><button data-btn="" type="button">Pausar</button></div><div class="cz s4"><p class="pedidoc" data-at="0">"Quiero una agenda para mi tienda."</p><div class="cod" data-at="1"><i></i><i class="m"></i><i class="c"></i><i class="m"></i></div><div class="app" data-at="2"><b>Agenda de la tienda</b><span>09:00 · 10:30 · 14:00</span></div><p class="ok" data-at="3">Revisas el resultado ✓</p></div></div>
+<div class="jl-txt">
+<p class="num">2025 · nivel AL3</p>
+<h3>"Construye para mí."</h3>
+<p class="bom">Lo que queríamos: crear sistemas sin dominar la programación.</p>
+<p>Causaron sensación el vibe coding (describes en tus propias palabras el sistema que quieres y la IA escribe el código), MCP y los agentes de programación. AL3 significa que la IA hace el trabajo y tú lo apruebas.</p>
+<ul class="marcos"><li><b>2 de febrero de 2025</b> Andrej Karpathy le da nombre al vibe coding (<a href="https://en.wikipedia.org/wiki/Vibe_coding" target="_blank" rel="noopener">fuente</a>)</li><li><b>24 de febrero de 2025</b> Anthropic presenta Claude Code (<a href="https://www.anthropic.com/news/claude-3-7-sonnet" target="_blank" rel="noopener">fuente</a>)</li><li><b>16 de mayo de 2025</b> OpenAI lanza Codex en la nube (<a href="https://openai.com/index/introducing-codex/" target="_blank" rel="noopener">fuente</a>)</li></ul>
+<p class="analogia">Como en el día a día: un contratista. Le describes la casa, él la construye y al final revisas la obra.</p>
+<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/vibe-coding/" target="_blank" rel="noopener">Vibe Coding en la práctica (curso)</a></li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Trabaja</span><button data-btn="" type="button">Pausar</button></div><div class="cz s5"><p class="hora" data-at="0"><b>lun 08:00</b> el agente arranca solo</p><p class="hora" data-at="1"><b>08:02</b> informe semanal listo</p><p class="hora" data-at="2"><b>08:05</b> 3 tareas pendientes con recordatorio enviado</p><p class="aviso" data-at="3">🔔 Te avisó: hay 1 decisión que tomar</p></div></div>
+<div class="jl-txt">
+<p class="num">2026 · nivel AL4</p>
+<h3>"Trabaja para mí."</h3>
+<p class="bom">Lo que queríamos: delegar trabajo a la IA.</p>
+<p>Causaron sensación OpenClaw, los "Jarvis" y el sistema operativo para agentes. Estos agentes trabajan solos, a horas programadas o en un servidor (una computadora que siempre está encendida). Solo te avisan cuando te necesitan. AL4 significa que solo revisas el resultado.</p>
+<ul class="marcos"><li><b>enero a febrero de 2026</b> OpenClaw, un agente de código abierto que funciona en tu computadora, causa sensación en GitHub (<a href="https://www.techtarget.com/it-strategy/feature/OpenClaw-and-Moltbook-explained-The-latest-AI-agent-craze" target="_blank" rel="noopener">fuente</a>)</li></ul>
+<p class="analogia">Como en el día a día: el asistente que tiene la llave de la oficina. Trabaja cuando no estás y te llama si necesitas tomar una decisión.</p>
+<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/os-agentes/guia/" target="_blank" rel="noopener">/os-agentes</a></li><li><a href="https://inematds.github.io/jarvis-painel/guia/" target="_blank" rel="noopener">Panel de tu Jarvis</a></li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Opera</span><button data-btn="" type="button">Pausar</button></div><div class="cz s6"><div class="tela"><div class="barra"><i></i><i></i><i></i></div><div class="campo" data-at="1">pedido 4471: copia</div><div class="enviar" data-at="2">Enviar</div><span class="m m0" data-at="0">➤</span><span class="m m1" data-at="1">➤</span><span class="m m2" data-at="2">➤</span></div><p class="pausa" data-at="3">⏸ ¿Hay que pagar? La IA se detiene y te pregunta.</p></div></div>
+<div class="jl-txt">
+<p class="num">diciembre de 2026 · nivel AL4 · dónde estamos hoy</p>
+<h3>"Opera por mí."</h3>
+<p class="bom">Lo que queríamos: dejar que la IA maneje la computadora.</p>
+<p>Ahora llaman la atención Skydive, Hover y los operadores de PC. La IA ve la pantalla, hace clic y escribe por ti en los programas que ya usas.</p>
+<ul class="marcos"><li><b>14 de diciembre de 2026</b> OpenAI lanza Skydive: la IA ve la pantalla, hace clic y escribe por ti (<a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive" target="_blank" rel="noopener">fuente</a>)</li><li><b>diciembre de 2026</b> Surgen operadores de código abierto y gratuitos, como Hover, con licencia MIT (<a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">ver</a>)</li></ul>
+<p class="analogia">Como en el día a día: le prestas tu computadora a alguien para que haga algo por ti. Esa persona ve la pantalla, hace clic y escribe.</p>
+<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">¿Skydive o Skynet? (banco de pruebas)</a></li><li><a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Hover, el operador de código abierto</a></li></ul>
+</div>
+</article>
+<article class="jeito-l hip">
+<div class="scan" data-cena="5"><div class="ctl"><span>Resuelve (hipótesis)</span><button data-btn="" type="button">Pausar</button></div><div class="cz s7"><div class="obj" data-at="0">Objetivo: responder a cada cliente en 1 día · termina cuando ya respondió a todos</div><div class="ciclo"><span data-at="1">intenta</span><span data-at="2">mide</span><span data-at="2">ajusta</span></div><div class="resul" data-at="3">Resultado + una propuesta para mejorar su forma de trabajar</div><div class="trava" data-at="4">🔒 La regla solo cambia si das tu aprobación</div></div></div>
+<div class="jl-txt">
+<p class="num">2027? · nivel AL5 · hipótesis</p>
+<h3>"Resuelve y mejora por tu cuenta."</h3>
+<p class="bom">Lo que querremos: delegar objetivos completos.</p>
+<p>La hipótesis de INEMA para 2027 es que habrá sistemas capaces de trabajar y mejorar por su cuenta. Le das a la IA un objetivo completo y te devuelve el resultado junto con ideas para mejorar su forma de trabajar. AL5 significa que la IA se encarga y te avisa. Por ahora, sigue siendo una hipótesis.</p>
+<p class="analogia">Como en el día a día: le das una meta al gerente y él vuelve con el resultado y con ideas para trabajar mejor.</p>
+<ul class="chips"><li>En INEMA: <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6: tú decides</a></li><li><a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Marcador 2027</a></li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Año</th><th>La instrucción</th><th>Lo que queríamos</th><th>Nivel (según INEMA)</th></tr></thead>
+<tbody>
+<tr><th>2022</th><td>Responde por mí.</td><td>Conversar con la IA</td><td>AL2: la IA te ayuda y tú haces el trabajo</td></tr>
+<tr><th>2023</th><td>Produce para mí.</td><td>Producir contenido</td><td>AL2: la IA te ayuda y tú haces el trabajo</td></tr>
+<tr><th>2024</th><td>Aprende sobre mi negocio.</td><td>Crear asistentes especializados</td><td>AL2: la IA te ayuda y tú haces el trabajo</td></tr>
+<tr><th>2025</th><td>Construye para mí.</td><td>Crear sistemas sin dominar la programación</td><td>AL3: la IA hace el trabajo y tú lo apruebas</td></tr>
+<tr><th>2026</th><td>Trabaja para mí.</td><td>Delegar trabajo a la IA</td><td>AL4: solo revisas el resultado</td></tr>
+<tr><th>diciembre de 2026</th><td>Opera por mí.</td><td>Dejar que la IA maneje la computadora</td><td>AL4: solo revisas el resultado</td></tr>
+<tr><th>2027? (hipótesis)</th><td>Resuelve y mejora por tu cuenta.</td><td>Delegar objetivos completos</td><td>AL5: la IA se encarga y te avisa</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+
+
+<section id="meuano"><div class="wrap"><div class="col">
+<p class="kicker">Las 7 preguntas</p>
+<h2>¿En qué año de la IA te quedaste?</h2>
+<p class="sub">Responde según lo que haces hoy, sin contar lo que planeas hacer. Tu navegador calcula el resultado sin enviar datos.</p>
+<ol class="quiz" id="quiz">
+<li><span class="qa">2022</span><p>¿Conversas con una IA (ChatGPT, Claude o Gemini) al menos una vez por semana?</p><span class="sn"><button type="button" data-i="0" data-r="1">Sí</button><button type="button" data-i="0" data-r="0">No</button></span></li>
+<li><span class="qa">2023</span><p>¿Usas instrucciones claras, con contexto, un ejemplo y un formato, para crear textos, imágenes u hojas de cálculo para tu trabajo?</p><span class="sn"><button type="button" data-i="1" data-r="1">Sí</button><button type="button" data-i="1" data-r="0">No</button></span></li>
+<li><span class="qa">2024</span><p>¿Tienes un asistente que ya conoce los documentos de tu trabajo, como un GPT, un proyecto de Claude o un NotebookLM?</p><span class="sn"><button type="button" data-i="2" data-r="1">Sí</button><button type="button" data-i="2" data-r="0">No</button></span></li>
+<li><span class="qa">2025</span><p>¿Ya creaste un sitio web, un sistema o una automatización describiendo con tus propias palabras lo que querías, sin escribir código?</p><span class="sn"><button type="button" data-i="3" data-r="1">Sí</button><button type="button" data-i="3" data-r="0">No</button></span></li>
+<li><span class="qa">2026</span><p>¿Tienes un agente que trabaja por su cuenta, con un horario programado o en un servidor, y te avisa solo cuando te necesita?</p><span class="sn"><button type="button" data-i="4" data-r="1">Sí</button><button type="button" data-i="4" data-r="0">No</button></span></li>
+<li><span class="qa">diciembre de 2026</span><p>¿Ya probaste en un entorno separado una IA que maneja las pantallas de tu computadora por ti?</p><span class="sn"><button type="button" data-i="5" data-r="1">Sí</button><button type="button" data-i="5" data-r="0">No</button></span></li>
+<li><span class="qa">2027?</span><p>¿Ya le asignas a la IA un objetivo completo y recibes tanto el resultado como sus propuestas para mejorar su forma de trabajar?</p><span class="sn"><button type="button" data-i="6" data-r="1">Sí</button><button type="button" data-i="6" data-r="0">No</button></span></li>
+</ol>
+<div class="resp" aria-live="polite">
+<p class="espera" data-k="x">Responde las 7 preguntas para ver tu año.</p>
+<div class="res" data-k="-1" hidden><p class="ano">Tu etapa es anterior a 2022 · nivel AL1</p><p>Ya estamos en diciembre de 2026. Te faltan 6 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2022, "Responde por mí."):</b> abre un chat con una IA y pídele ayuda con algo concreto que tengas que hacer esta semana en el trabajo.</p></div>
+<div class="res" data-k="0" hidden><p class="ano">Tu etapa es 2022 ("Responde por mí.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 5 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2023, "Produce para mí."):</b> escribe una instrucción con contexto, un ejemplo y el formato que quieres recibir. Guarda en una carpeta las instrucciones que funcionen.</p><p>Empieza con <a href="https://inematds.github.io/prompts10x/guia/" target="_blank" rel="noopener">Prompts 10x</a></p></div>
+<div class="res" data-k="1" hidden><p class="ano">Tu etapa es 2023 ("Produce para mí.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 4 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2024, "Aprende sobre mi negocio."):</b> crea un asistente con 3 a 5 documentos de tu trabajo y hazle las preguntas que te hacen tus clientes.</p><p>Empieza con <a href="https://inematds.github.io/nod-n8n/guia/" target="_blank" rel="noopener">Nod, el agente personal de n8n</a></p></div>
+<div class="res" data-k="2" hidden><p class="ano">Tu etapa es 2024 ("Aprende sobre mi negocio.") · nivel AL2</p><p>Ya estamos en diciembre de 2026. Te faltan 3 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2025, "Construye para mí."):</b> pídele a un agente de programación (Claude Code o Codex) que cree una herramienta sencilla que usarías mañana. Revisa lo que hizo.</p><p>Empieza con <a href="https://inematds.github.io/vibe-coding/" target="_blank" rel="noopener">Vibe Coding en la práctica (curso)</a></p></div>
+<div class="res" data-k="3" hidden><p class="ano">Tu etapa es 2025 ("Construye para mí.") · nivel AL3</p><p>Ya estamos en diciembre de 2026. Te faltan 2 etapas para llegar hasta ahí.</p><p><b>Siguiente paso (2026, "Trabaja para mí."):</b> elige una tarea semanal fácil de revisar, como preparar un informe, hacer un resumen o mandar recordatorios sobre pendientes. Deja que un agente la haga y revisa el resultado.</p><p>Empieza con <a href="https://inematds.github.io/os-agentes/guia/" target="_blank" rel="noopener">/os-agentes</a> · <a href="https://inematds.github.io/jarvis-painel/guia/" target="_blank" rel="noopener">Panel de tu Jarvis</a></p></div>
+<div class="res" data-k="4" hidden><p class="ano">Tu etapa es 2026 ("Trabaja para mí.") · nivel AL4</p><p>Ya estamos en diciembre de 2026. Te falta 1 etapa para llegar hasta ahí.</p><p><b>Siguiente paso (diciembre de 2026, "Opera por mí."):</b> antes de darle al operador acceso a tus archivos, pruébalo en un entorno simulado y fíjate qué haría.</p><p>Empieza con <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">¿Skydive o Skynet?</a> · <a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Hover, el operador de código abierto</a></p></div>
+<div class="res" data-k="5" hidden><p class="ano">Tu etapa es diciembre de 2026 ("Opera por mí.") · nivel AL4</p><p>Estás al día con diciembre de 2026.</p><p><b>Siguiente paso (2027?, "Resuelve y mejora por tu cuenta."):</b> escribe un objetivo, define cómo sabrás que se cumplió y qué reglas debe respetar la IA. Quédate con la última palabra.</p><p>Empieza con <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6</a> · <a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Marcador 2027</a></p></div>
+<div class="res" data-k="6" hidden><p class="ano">Tu etapa es 2027? ("Resuelve y mejora por tu cuenta.") · nivel AL5</p><p>Ya vas por delante del resto del mundo. Le asignas objetivos completos a la IA. Mantén los límites claros.</p><p>Empieza con <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6</a></p></div>
+<p class="pulo" hidden>Ya haces algunas cosas de etapas más avanzadas y tienes una etapa anterior pendiente. Afianza primero la etapa que te faltó.</p>
+<p class="mut esc">Revisa tu nivel en cada tarea con <a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Escalera 2028</a>. ¿Quieres el plan de 4 semanas? <a href="#comecar">Copia la instrucción</a>.</p>
+</div>
+<script>
+(function(){
+var q=document.getElementById('quiz');if(!q)return;
+var box=q.parentNode, resp=[null,null,null,null,null,null,null];
+function mostra(){
+  var i, n=0, ate=-1, parou=0, pulo=0;
+  for(i=0;i!==7;i++){ if(resp[i]!==null){n++;} }
+  for(i=0;i!==7;i++){ if(parou===0){ if(resp[i]===true){ate=i;}else{parou=1;} }else{ if(resp[i]===true){pulo=1;} } }
+  [].forEach.call(box.querySelectorAll('.res'),function(r){ r.hidden=(n!==7)||(+r.getAttribute('data-k')!==ate); });
+  box.querySelector('.espera').hidden=(n===7);
+  box.querySelector('.pulo').hidden=!((n===7)?pulo:0);
+}
+[].forEach.call(q.querySelectorAll('button[data-r]'),function(b){
+  b.onclick=function(){
+    var i=+b.getAttribute('data-i');
+    resp[i]=(b.getAttribute('data-r')==='1');
+    [].forEach.call(b.parentNode.querySelectorAll('button'),function(x){ x.classList.toggle('on',x===b); x.setAttribute('aria-pressed',x===b?'true':'false'); });
+    mostra();
+  };
+});
+})();
+</script>
+</div></div></section>
+
+
+
+<section id="horizonte"><div class="wrap">
+<p class="kicker">Hacia dónde vamos</p>
+<h2>2027, 2028 y 2030: qué se prevé y qué puedes hacer hoy</h2>
+<p class="sub">Aquí hablamos de predicciones. En cada una verás quién la hizo y cuándo. La idea de que 2027 marca una nueva etapa es una hipótesis de INEMA.</p>
+<div class="horiz">
+<article class="hz"><p class="hz-ano">2027</p><h3>La IA empieza a investigar sobre IA</h3>
+<p class="prev"><span>Predicción</span> AI Futures Project (autores de AI 2027), 10 de noviembre de 2026: todos los autores pasaron a considerar probable que en 2027 haya una IA que supere a los humanos en la investigación sobre IA. <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Ver en el Reloj 2027</a></p>
+<p><b>Qué puedes hacer:</b> define qué debe lograr la IA y cómo sabrás que terminó. Mantén los límites que la IA no puede cambiar.</p>
+<ul class="lk"><li><a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Marcador 2027: 10 predicciones con fecha para comprobarlas</a></li><li><a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Reloj 2027: vuelve a hacer las cuentas y mide tu semana</a></li><li><a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6: la IA mejora y tú decides</a></li></ul></article>
+<article class="hz"><p class="hz-ano">2028</p><h3>La IA apunta al trabajo de oficina</h3>
+<p class="prev"><span>Predicción</span> AI Futures Project, 10 de noviembre de 2026: hay entre un 35% y un 65% de probabilidad de que antes de 2028 exista una IA capaz de automatizar todo el trabajo de oficina. <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Ver en el Reloj 2027</a></p>
+<p><b>Qué puedes hacer:</b> aprende a dirigir la IA y lleva cada una de tus tareas al siguiente escalón.</p>
+<ul class="lk"><li><a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Escalera 2028: descubre tu escalón entre AL1–AL5</a></li><li><a href="https://inematds.github.io/ia2028alerta/" target="_blank" rel="noopener">Alerta IA 2028: la IA que se mejora a sí misma</a></li></ul></article>
+<article class="hz"><p class="hz-ano">2030</p><h3>Las profesiones de quienes dirigen la IA</h3>
+<p class="prev"><span>Predicción</span> Bill Gates, en una entrevista con Decoder (The Verge), prevé una transición de unos 20 años con IA y robots. Habrá ganadores y perdedores. 2030 apenas marca el comienzo. <a href="https://inematds.github.io/revolucao-2-20/guia/" target="_blank" rel="noopener">Ver en la Revolución 2·20</a></p>
+<p><b>Qué puedes hacer:</b> asume un papel que la IA no puede cumplir por sí sola. Toma decisiones, revisa, enseña y responde por el resultado.</p>
+<ul class="lk"><li><a href="https://inematds.github.io/profissional-2030/" target="_blank" rel="noopener">Profesional 2030: consultor, auditor, mentor y entrenador de IA</a></li><li><a href="https://inematds.github.io/pha2030-aula/" target="_blank" rel="noopener">PHA 2030: prepara a personas y empresas para adoptar la IA</a></li><li><a href="https://inematds.github.io/revolucao-2-20/guia/" target="_blank" rel="noopener">Revolución 2·20: los plazos de Gates</a></li></ul></article>
+</div>
+</div></section>
+
+
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Tres preguntas antes de confiar en tu año</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>¿Por qué mi año es la última etapa que completé en orden?</h3>
+<p class="sub">Porque cada etapa se apoya en la anterior. Un agente que trabaja por su cuenta (2026) necesita instrucciones claras (2023) y conocer tus documentos de trabajo (2024).</p>
+<div class="duas">
+<div class="bloco">
+<h3>Cómo se calcula tu año</h3>
+<p>La página recorre las 7 preguntas en orden y se detiene en el primer «no». Tu año corresponde a la etapa anterior a ese «no».</p>
+<p class="medido">El kit y la instrucción para la IA usan la misma regla.</p>
+</div>
+<div class="bloco">
+<h3>Un ejemplo</h3>
+<p class="mut">Si ya creaste un sistema al describirlo con tus propias palabras (2025), pero aún no tienes un asistente que conozca tus documentos de trabajo (2024), te quedas en 2023. La página te avisa que te faltó un escalón.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> piensa en una escalera de obra. Puedes saltarte un escalón de vez en cuando. Si subes con peso, necesitas pisarlos todos.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>¿2027, 2028 y 2030 ya están decididos?</h3>
+<p class="sub">No. Cada hecho tiene fecha y fuente. El resto está marcado como hipótesis o pronóstico.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que sabemos</h3>
+<ul class="lista sim">
+<li><div><strong>Los 12 hitos con fecha</strong><span>del 30 de noviembre de 2022 (ChatGPT) al 14 de diciembre de 2026 (Skydive), cada uno con un enlace a su fuente.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Hipótesis y pronósticos</h3>
+<ul class="lista">
+<li><div><strong>2027 como etapa y el nivel AL6</strong><span>hipótesis del INEMA.</span></div></li>
+<li><div><strong>2028 y 2030</strong><span>pronósticos de terceros, con el nombre de quien hizo cada pronóstico y la fecha en que lo hizo.</span></div></li>
+<li><div><strong>La relación año → nivel AL</strong><span>interpretación del INEMA a partir de la Escalera 2028.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> el pronóstico del tiempo te ayuda a decidir si llevas paraguas. Solo cuando llueve sabes que acertó. El Marcador 2027 registra cada pronóstico y la fecha en que toca comprobarlo.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>¿Es seguro dejar que la IA maneje mi computadora?</h3>
+<p class="sub">Esta página no certifica la seguridad de ningún operador. Si llegas a diciembre de 2026, el siguiente paso es hacer una prueba en un entorno donde tus datos y archivos importantes estén a salvo.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Antes de darle el control</h3>
+<p>Prueba el operador en un entorno simulado y observa qué haría. Eso propone <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">¿Skydive o Skynet?</a> del INEMA.</p>
+</div>
+<div class="bloco">
+<h3>Lo que siempre debes revisar antes de autorizar</h3>
+<ul class="lista">
+<li><div><strong>Dinero y contratos</strong><span>pagos, compras y firmas.</span></div></li>
+<li><div><strong>Datos de clientes</strong><span>y cualquier acción que no puedas deshacer.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> quien está aprendiendo a manejar primero practica en un estacionamiento vacío y luego sale a la calle. La tarjeta del banco se queda contigo.</p>
+</div>
+</div></section>
+
+
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Qué necesitas y qué no promete el Roadmap</h2>
+<p class="sub"><strong>¿No tienes una IA a mano?</strong> Puedes responder las <a href="#meuano">7 preguntas</a> en esta página.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Qué necesitas</h3>
+<ul class="lista sim">
+<li><div><strong>Una IA con la que puedas conversar.</strong><span>Usa la que ya conoces, sea Claude, ChatGPT o Gemini, para hacer las preguntas y armar el plan de 4 semanas.</span></div></li>
+<li><div><strong>Responder según lo que haces hoy.</strong><span>Si respondes según lo que planeas hacer, te saldrá un año más avanzado del que te corresponde.</span></div></li>
+<li><div><strong>Nada más.</strong><span>Sin registrarte, abrir otra cuenta ni programar.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué no promete el Roadmap</h3>
+<ul class="lista">
+<li><div><strong>Adivinar el futuro.</strong><span>2027 es una hipótesis. Las previsiones para 2028 y 2030 son de terceros.</span></div></li>
+<li><div><strong>Medir tu productividad.</strong><span>Te muestra lo que ya haces con la IA, no cuánto produces.</span></div></li>
+<li><div><strong>Decirte que una herramienta es segura.</strong><span>Prueba los agentes y operadores antes de usarlos en tareas importantes.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Para empezar, pega esta instrucción en tu IA</h2>
+<ol class="tres">
+<li><p>Abre la IA con la que ya conversas: Claude, ChatGPT o Gemini.</p></li>
+<li><p>Pega la instrucción. La IA te hará las 7 preguntas, una por una.</p></li>
+<li><p>Responde sí o no. La IA te dirá en qué año estás, te dará un plan de 4 semanas para avanzar una fase y te indicará qué debes revisar antes de darlo por terminado.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Solo tienes que copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Lee el Roadmap 2027 de INEMA: https://inematds.github.io/roadmap2027/guia/es/
+Son 7 fases de la IA, de 2022 a 2027: Responde (2022), Produce (2023), Aprende sobre mi negocio (2024),
+Construye (2025), Trabaja (2026), Opera (diciembre de 2026) y Resuelve y mejora por tu cuenta (2027, hipótesis).
+
+1. Hazme las 7 preguntas del kit, una por fase. Hazlas de una en una y espera mi respuesta de sí o no.
+2. Dime en qué "año de la IA" vivo: el más reciente cuya fase ya tengo incorporada sin haberme saltado ninguna de las anteriores.
+3. Prepara un plan de 4 semanas para que avance UNA fase. Propón una acción por semana que pueda aplicar en mi trabajo.
+4. Señala qué debo revisar antes de darlo por terminado (dinero, contratos, datos de clientes y acciones que no se pueden deshacer).
+Usa un lenguaje sencillo. No presentes las predicciones como hechos ni inventes cifras.
+
+Las 7 preguntas:
+- 2022: ¿Conversas con una IA (ChatGPT, Claude o Gemini) al menos una vez por semana?
+- 2023: ¿Usas instrucciones claras (con contexto, un ejemplo y un formato) para crear textos, imágenes u hojas de cálculo para tu trabajo?
+- 2024: ¿Tienes un asistente que ya conoce los documentos de tu trabajo (un GPT, un proyecto de Claude o un NotebookLM)?
+- 2025: ¿Ya creaste un sitio web, un sistema o una automatización explicando con tus propias palabras lo que querías, sin escribir código?
+- 2026: ¿Tienes un agente que trabaja por su cuenta (con tareas programadas o en un servidor) y solo te contacta cuando te necesita?
+- diciembre de 2026: ¿Ya probaste, en un entorno separado, una IA que maneja las pantallas de tu computadora por ti?
+- 2027?: ¿Ya le das a la IA un OBJETIVO completo en vez de una tarea puntual y recibes el resultado junto con una propuesta para mejorar su propio proceso?</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres ver tu resultado sin usar IA?</h3><p class="mut">Responde las <a href="#meuano">7 preguntas</a> en esta página. El resultado aparece al instante.</p></div>
+<div class="bloco"><h3>¿Dónde puedes descargarlo?</h3><p class="mut">Todo funciona en esta página sin instalar nada. Si usas la terminal, descarga el kit abierto y gratuito del repositorio <a href="https://github.com/inematds/roadmap2027" target="_blank" rel="noopener">github.com/inematds/roadmap2027</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/roadmap2027/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/roadmap2027/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
+</div>
+</div></div></section>
+
+
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Mira el proyecto en video</h2>
+
+
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Verificado con fuentes y pruebas</h2>
+<div class="numeros">
+<div class="numero"><b>12</b><span>hitos con fecha y enlace a su fuente en la línea de tiempo, de 2022 a diciembre de 2026.</span></div>
+<div class="numero"><b>30 de noviembre de 2022</b><span>OpenAI lanza ChatGPT. Así empieza la línea de tiempo (fuente: OpenAI).</span></div>
+<div class="numero"><b>14 de diciembre de 2026</b><span>OpenAI lanza Skydive, que puede ver la pantalla, hacer clic y escribir. Hasta aquí hemos llegado (fuente: OpenAI).</span></div>
+<div class="numero"><b>19 de 19</b><span>pruebas automáticas del kit superadas el 20 de diciembre de 2026, entre ellas la del cálculo de tu año y la del escalón que te saltaste.</span></div>
+</div>
+<p class="sub fonte">Fuentes: OpenAI, Anthropic, Wikipedia (en inglés) y TechTarget. Los enlaces están en cada tramo de la línea de tiempo y en <a href="https://github.com/inematds/roadmap2027/blob/main/LINHA.md" target="_blank" rel="noopener">LINHA.md</a> (en portugués). Predicciones: AI Futures Project (10 de noviembre de 2026) y Bill Gates (Decoder).</p>
+</div></section>
+
+
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Necesito saber programar?</summary><p>No. Responde las 7 preguntas en esta página o pega la instrucción en la IA que ya usas.</p></details>
+<details><summary>¿Tiene algún costo?</summary><p>No. El Roadmap 2027 es gratis y abierto. Si usas una IA de pago, puedes hacerlo con tu suscripción.</p></details>
+<details><summary>¿Mis respuestas se envían a algún lugar?</summary><p>En esta página, no. El cálculo se hace en tu navegador. Si usas la instrucción, tus respuestas quedan en la conversación con la IA que elegiste.</p></details>
+<details><summary>¿Por qué se usa el año en que se popularizó y no el de lanzamiento?</summary><p>Porque lo que cuenta es cuándo la mayoría empezó a usarlo. GPT-4 salió en marzo de 2023, pero a lo largo de ese año todo el mundo empezó a hablar de cómo escribir buenas instrucciones.</p></details>
+<details><summary>¿Qué significan AL2, AL3, AL4 y AL5?</summary><p>Son los niveles de la Escalera 2028. En AL2, la IA te ayuda y haces el trabajo. En AL3, la IA lo hace y lo apruebas. En AL4, solo revisas. En AL5, la IA se encarga y te avisa. AL6 es una hipótesis en la que la IA mejora su propio proceso.</p></details>
+<details><summary>¿Cada cuánto vuelvo a responder?</summary><p>Cada 3 meses. Si pasaste al siguiente nivel, tu próximo paso también cambia.</p></details>
+</div>
+</div></div></section>
+
+
+
+<section class="fecho"><div class="wrap">
+<h2>¿Y en qué año de la IA te quedaste?</h2>
+<p>El Roadmap 2027 es gratis en inema.club, directo en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
+<p class="tresv"><a href="https://github.com/inematds/roadmap2027/blob/main/LINHA.md" target="_blank" rel="noopener">La línea de tiempo con las fuentes</a><a href="https://github.com/inematds/roadmap2027/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/roadmap2027" target="_blank" rel="noopener">El kit en GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Roadmap 2027 · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/roadmap2027" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='roadmap2027-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
