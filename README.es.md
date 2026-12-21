@@ -26,6 +26,8 @@ Cada fase tiene fecha y fuente en [LINHA.md](LINHA.md). El año indicado es aque
 
 Guía completa (página de presentación + paso a paso): **https://inematds.github.io/roadmap2027/guia/es/**
 
+🎬 Vídeo: https://www.youtube.com/watch?v=o1Z4W34C-PM
+
 ## 🛠️ Construir desde cero
 
 De una carpeta vacía a un kit en funcionamiento, con los prompts para Claude Code o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.

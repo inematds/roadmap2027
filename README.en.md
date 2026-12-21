@@ -26,6 +26,8 @@ Each phase has a date and a source in [LINHA.md](LINHA.md). The year reflects wh
 
 Read the full guide, including the overview and step-by-step instructions, at **https://inematds.github.io/roadmap2027/guia/en/**
 
+🎬 Video: https://www.youtube.com/watch?v=o1Z4W34C-PM
+
 ## 🛠️ Build from scratch
 
 Go from an empty folder to a working kit with the Claude Code or Codex prompts in **[PLAYBOOK.md](PLAYBOOK.md)**.
