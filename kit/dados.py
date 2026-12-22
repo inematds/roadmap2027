@@ -206,15 +206,12 @@ HORIZONTE = [
     {
         "ano": "2030",
         "titulo": "As profissões de quem comanda a IA",
-        "previsoes": [
-            ("Bill Gates, entrevista ao Decoder (The Verge)",
-             "uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores",
-             "https://inematds.github.io/revolucao-2-20/guia/"),
-        ],
+        "previsoes": [],
         "inema": [("Profissional 2030: consultor, auditor, mentor e treinador de IA", "https://inematds.github.io/profissional-2030/"),
                   ("PHA 2030: preparar pessoas e empresas para adotar IA", "https://inematds.github.io/pha2030-aula/"),
-                  ("Revolução 2·20: os prazos de Gates", "https://inematds.github.io/revolucao-2-20/guia/")],
-        "leitura": "Leitura do INEMA: 2030 fica no começo dessa transição, não no fim.",
+                  ("Revolução 2·20: a transição de 20 anos com IA e robôs", "https://inematds.github.io/revolucao-2-20/guia/")],
+        "leitura": ("Leitura do INEMA: 2030 fica no começo de uma transição de uns 20 anos, com IA e robôs, "
+                    "com ganhadores e perdedores, e não no fim."),
         "conferir": "Como estão o emprego e os incidentes de segurança com IA?",
         "voce": "Ter um papel que a IA não ocupa sozinha: decidir, conferir, ensinar e responder pelo resultado.",
     },

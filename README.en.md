@@ -85,7 +85,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
 ## Sources
 
 Launches and milestones are documented by OpenAI (ChatGPT, GPT-4, GPTs, GPT Store, GPT-4o, Codex, Skydive), Anthropic (MCP, Claude Code),
-Wikipedia (vibe coding), and TechTarget (OpenClaw). Forecasts come from the AI Futures Project (November 10, 2026) and Bill Gates (Decoder).
+Wikipedia (vibe coding), and TechTarget (OpenClaw). The forecast comes from the AI Futures Project (November 10, 2026).
 All source links are in [LINHA.md](LINHA.md).
 
 Find free projects and courses at https://inema.club · MIT License.

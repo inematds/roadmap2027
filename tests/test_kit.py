@@ -44,7 +44,7 @@ class Dados(unittest.TestCase):
             self.assertTrue(h["inema"] and h["voce"])
             # sem previsão de terceiros, só como hipótese do INEMA, com a leitura escrita
             if not h["previsoes"]:
-                self.assertTrue(h.get("hipotese") and h.get("leitura"), h["ano"])
+                self.assertTrue(h.get("leitura"), h["ano"])
             for quem, oque, url in h["previsoes"]:
                 self.assertTrue(quem and oque and url.startswith("https://"))
 

@@ -85,7 +85,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
 ## Fuentes
 
 Lanzamientos: OpenAI (ChatGPT, GPT-4, GPTs, GPT Store, GPT-4o, Codex, Skydive), Anthropic (MCP, Claude Code),
-Wikipedia (vibe coding), TechTarget (OpenClaw). Previsiones: AI Futures Project (10/11/2026) y Bill Gates (Decoder).
+Wikipedia (vibe coding), TechTarget (OpenClaw). Predicción: AI Futures Project (10/11/2026).
 Enlaces completos en [LINHA.md](LINHA.md).
 
 Proyectos y cursos gratuitos: https://inema.club · Licencia MIT.

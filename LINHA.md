@@ -67,13 +67,12 @@ O custo da IA não é só o do modelo: pôr para funcionar, supervisionar e corr
 - INEMA: [Alerta IA 2028: a IA que melhora a si mesma](https://inematds.github.io/ia2028alerta/)
 
 ### 2030: As profissões de quem comanda a IA
-- Previsão de Bill Gates, entrevista ao Decoder (The Verge): uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores ([ver](https://inematds.github.io/revolucao-2-20/guia/))
-- Leitura do INEMA: 2030 fica no começo dessa transição, não no fim.
+- Leitura do INEMA: 2030 fica no começo de uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores, e não no fim.
 - **Conferir:** Como estão o emprego e os incidentes de segurança com IA?
 - **Você:** Ter um papel que a IA não ocupa sozinha: decidir, conferir, ensinar e responder pelo resultado.
 - INEMA: [Profissional 2030: consultor, auditor, mentor e treinador de IA](https://inematds.github.io/profissional-2030/)
 - INEMA: [PHA 2030: preparar pessoas e empresas para adotar IA](https://inematds.github.io/pha2030-aula/)
-- INEMA: [Revolução 2·20: os prazos de Gates](https://inematds.github.io/revolucao-2-20/guia/)
+- INEMA: [Revolução 2·20: a transição de 20 anos com IA e robôs](https://inematds.github.io/revolucao-2-20/guia/)
 
 ### 2032+: Os robôs chegam ao trabalho físico (hipótese)
 - Hipótese do INEMA: depois do escritório, robôs e humanoides levam a automação a obras, campo, fábrica, logística e até cirurgia. Vem um período de turbulência, com emprego e renda mudando antes de comida, moradia e saúde ficarem mais baratas, e depois uma reorganização econômica que pode chegar à abundância. Se trabalhar virar opção, a pergunta passa a ser onde cada um acha propósito.
