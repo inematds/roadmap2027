@@ -1,5 +1,5 @@
 """Comandos do Roadmap 2027. Só Python 3, nada sai da sua máquina."""
-from .dados import ERAS, HORIZONTE, ESCADA, ESCADA_LINK, GUIA, HOJE, indice
+from .dados import ERAS, HORIZONTE, ESCADA, ESCADA_LINK, GUIA, HOJE, PERFIS, DIFERENTE, PRESSAO, PRESSAO_NOTA, indice
 
 
 def linha():
@@ -7,22 +7,34 @@ def linha():
     for e in ERAS:
         tag = "  (hipótese)" if e.get("hipotese") else ""
         out.append(f"{e['ano']:>9}  {e['comando']:<30} {e['hype']}{tag}")
-        out.append(f"{'':>9}  desejo: {e['desejo']} · nível {e['al']} ({ESCADA[e['al']]})")
+        out.append(f"{'':>9}  desejo: {e['desejo']} · nível {e['al']} ({ESCADA[e['al']]}) · perfil {e['perfil']}")
         for data, oque, _ in e["marcos"]:
             out.append(f"{'':>9}  · {data}: {oque}")
         out.append("")
     out.append("A ligação ano → nível AL é leitura do INEMA (escada AL1–AL5 da Escada 2028). AL6 = hipótese.")
+    out.append("Perfis (leitura do INEMA): " + " → ".join(f"{k} ({v})" for k, v in PERFIS.items()) + ".")
     return "\n".join(out)
 
 
 def horizonte():
-    out = ["PARA ONDE VAMOS — 2027, 2028, 2030 (previsões, com quem previu e quando)", ""]
+    out = ["PARA ONDE VAMOS — 2027, 2028, 2030 e depois (previsões, com quem previu e quando)", ""]
+    out.append("Por que desta vez é diferente (leitura do INEMA):")
+    for antes, agora in DIFERENTE:
+        out.append(f"  antes, a tecnologia {antes}; agora, a IA {agora}")
+    out.append("")
+    out.append("A pressão para automatizar (leitura do INEMA):")
+    out.append("  " + " → ".join(PRESSAO))
+    out.append(f"  {PRESSAO_NOTA}")
+    out.append("")
     for h in HORIZONTE:
-        out.append(f"{h['ano']}: {h['titulo']}")
+        tag = "  (hipótese)" if h.get("hipotese") else ""
+        out.append(f"{h['ano']}: {h['titulo']}{'' if 'hipótese' in h['titulo'] else tag}")
         for quem, oque, _ in h["previsoes"]:
             out.append(f"  previsão · {quem}: {oque}")
         if h.get("leitura"):
             out.append(f"  {h['leitura']}")
+        if h.get("conferir"):
+            out.append(f"  conferir: {h['conferir']}")
         out.append(f"  você: {h['voce']}")
         for nome, url in h["inema"]:
             out.append(f"  INEMA · {nome}: {url}")
@@ -54,6 +66,7 @@ def avaliar(respostas):
         "ano": atual["ano"] if atual else "antes de 2022",
         "comando": atual["comando"] if atual else "—",
         "al": atual["al"] if atual else "AL1",
+        "perfil": atual["perfil"] if atual else "Consumidor",
         "seguinte": seguinte,
         "atras": atras,
         "adiantado": ate > hoje,
@@ -62,7 +75,7 @@ def avaliar(respostas):
 
 
 def relatorio(res):
-    out = [f"Você vive em: {res['ano']}  ({res['comando']})  · nível {res['al']}"]
+    out = [f"Você vive em: {res['ano']}  ({res['comando']})  · nível {res['al']} · perfil {res['perfil']}"]
     if res["adiantado"]:
         out.append("Você já está à frente do mundo: entrega objetivos inteiros. Cuide das travas (Controle AL6).")
     elif res["atras"] == 0:
@@ -103,15 +116,22 @@ def markdown():
     """Gera o LINHA.md (fonte única → texto com links)."""
     out = ["# Linha do tempo da IA: da conversa à ação (2022 → 2030)", "",
            "Gerado por `python3 -m kit markdown` a partir de `kit/dados.py`. O ano de cada fase é o ano do hype.",
-           "A ligação ano → nível AL é leitura do INEMA; 2027 e AL6 são hipótese.", "",
+           "A ligação ano → nível AL e o perfil são leitura do INEMA; 2027, 2032+ e AL6 são hipótese.", "",
            "## O que fizemos", "",
-           "| Ano | Comando | Hype | O que desejávamos | Nível |", "|---|---|---|---|---|"]
+           "| Ano | Comando | Hype | O que desejávamos | Nível | Perfil |", "|---|---|---|---|---|---|"]
     for e in ERAS:
-        out.append(f"| {e['ano']} | {e['comando']} | {e['hype']} | {e['desejo']} | {e['al']} |")
+        out.append(f"| {e['ano']} | {e['comando']} | {e['hype']} | {e['desejo']} | {e['al']} | {e['perfil']} |")
+    out += ["", "Perfis (leitura do INEMA): " + " · ".join(f"**{k}**, {v}" for k, v in PERFIS.items()) + "."]
     out += ["", "## Marcos com fonte", ""]
     for e in ERAS:
         for data, oque, url in e["marcos"]:
             out.append(f"- **{data}** — {oque} ([fonte]({url}))")
+    out += ["", "## Por que desta vez é diferente (leitura do INEMA)", "",
+            "| A tecnologia de antes | A IA de agora |", "|---|---|"]
+    for antes, agora in DIFERENTE:
+        out.append(f"| {antes[0].upper() + antes[1:]} | {agora[0].upper() + agora[1:]} |")
+    out += ["", "## A pressão para automatizar (leitura do INEMA)", "",
+            " → ".join(PRESSAO).capitalize() + ".", "", PRESSAO_NOTA]
     out += ["", "## Para onde vamos (previsões)", ""]
     for h in HORIZONTE:
         out.append(f"### {h['ano']}: {h['titulo']}")
@@ -119,6 +139,8 @@ def markdown():
             out.append(f"- Previsão de {quem}: {oque} ([ver]({url}))")
         if h.get("leitura"):
             out.append(f"- {h['leitura']}")
+        if h.get("conferir"):
+            out.append(f"- **Conferir:** {h['conferir']}")
         out.append(f"- **Você:** {h['voce']}")
         for nome, url in h["inema"]:
             out.append(f"- INEMA: [{nome}]({url})")

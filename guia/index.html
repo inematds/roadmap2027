@@ -344,7 +344,13 @@
 .resp .ano{font:800 1.15rem Sora,sans-serif}
 .resp .pulo{font-weight:600}
 .resp .esc{margin-top:12px;font-size:.93rem}
-.horiz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.horiz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.tabela.t2{min-width:0}
+@media (max-width:860px){.tw2{background:none}.tw2::before{display:none}}
+.hz .conf{font-size:.93rem;color:var(--amb-t)}
+.cadeia{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0;counter-reset:c}
+.cadeia li{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 12px;font-size:.93rem}
+.cadeia li+li::before{content:"\2192";margin-right:8px;color:var(--amb-t);font-weight:700}
 .hz{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:20px}
 .hz-ano{margin:0;font:800 2.4rem/1 Sora,sans-serif;color:var(--amb)}
 .hz h3{margin:8px 0 12px}
@@ -365,7 +371,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">A linha</a><a href="#meuano">Seu ano</a><a href="#horizonte">2027–2030</a><a href="#comecar">Na prática</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">A linha</a><a href="#meuano">Seu ano</a><a href="#horizonte">2027–2032+</a><a href="#comecar">Na prática</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 
@@ -403,7 +409,7 @@
 <ul class="tres-j">
 <li>o que fizemos: de 2022 a dezembro de 2026, o comando que se dava à IA em cada época, com os marcos datados;</li>
 <li>as 7 perguntas: o seu "ano da IA" e o próximo passo, com o projeto do INEMA para aquela fase;</li>
-<li>para onde vamos: 2027, 2028 e 2030, com quem previu o quê e quando.</li>
+<li>para onde vamos: 2027, 2028, 2030 e o 2032+ dos robôs, com quem previu o quê e quando, e o que conferir em cada data.</li>
 </ul>
 <p class="mut">Responda aqui na página ou cole o pedido na IA que você já usa. Quem usa terminal encontra o mesmo teste no kit do GitHub.</p>
 <h2 style="margin-top:44px">O que é o "ano da IA"</h2>
@@ -553,18 +559,19 @@
 </div>
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th>Ano</th><th>O comando</th><th>O que desejávamos</th><th>Nível (leitura do INEMA)</th></tr></thead>
+<thead><tr><th>Ano</th><th>O comando</th><th>O que desejávamos</th><th>Nível (leitura do INEMA)</th><th>Perfil</th></tr></thead>
 <tbody>
-<tr><th>2022</th><td>Responda para mim.</td><td>Conversar com a IA</td><td>AL2: a IA ajuda, você faz</td></tr>
-<tr><th>2023</th><td>Produza para mim.</td><td>Produzir conteúdo</td><td>AL2: a IA ajuda, você faz</td></tr>
-<tr><th>2024</th><td>Aprenda sobre o meu negócio.</td><td>Criar assistentes especializados</td><td>AL2: a IA ajuda, você faz</td></tr>
-<tr><th>2025</th><td>Construa para mim.</td><td>Criar sistemas sem dominar programação</td><td>AL3: a IA faz e você aprova</td></tr>
-<tr><th>2026</th><td>Trabalhe para mim.</td><td>Delegar trabalho à IA</td><td>AL4: você só confere</td></tr>
-<tr><th>dez/2026</th><td>Opere por mim.</td><td>Deixar a IA operar o computador</td><td>AL4: você só confere</td></tr>
-<tr><th>2027? (hipótese)</th><td>Resolva e melhore sozinho.</td><td>Delegar objetivos completos</td><td>AL5: a IA cuida e chama você</td></tr>
+<tr><th>2022</th><td>Responda para mim.</td><td>Conversar com a IA</td><td>AL2: a IA ajuda, você faz</td><td>Consumidor</td></tr>
+<tr><th>2023</th><td>Produza para mim.</td><td>Produzir conteúdo</td><td>AL2: a IA ajuda, você faz</td><td>Consumidor</td></tr>
+<tr><th>2024</th><td>Aprenda sobre o meu negócio.</td><td>Criar assistentes especializados</td><td>AL2: a IA ajuda, você faz</td><td>Consumidor</td></tr>
+<tr><th>2025</th><td>Construa para mim.</td><td>Criar sistemas sem dominar programação</td><td>AL3: a IA faz e você aprova</td><td>Construtor</td></tr>
+<tr><th>2026</th><td>Trabalhe para mim.</td><td>Delegar trabalho à IA</td><td>AL4: você só confere</td><td>Orquestrador</td></tr>
+<tr><th>dez/2026</th><td>Opere por mim.</td><td>Deixar a IA operar o computador</td><td>AL4: você só confere</td><td>Orquestrador</td></tr>
+<tr><th>2027? (hipótese)</th><td>Resolva e melhore sozinho.</td><td>Delegar objetivos completos</td><td>AL5: a IA cuida e chama você</td><td>Orquestrador</td></tr>
 </tbody>
 </table>
 </div>
+<p class="sub" style="margin-top:18px">Os três perfis são leitura do INEMA: <b>Consumidor</b> usa soluções de IA criadas por outros; <b>Construtor</b> cria os próprios sistemas e automatiza tarefas; <b>Orquestrador</b> supervisiona e melhora sistemas que rodam sozinhos. Construir os seus sistemas e aprender a delegar dá liberdade para trocar de ferramenta. Amplia a sua capacidade de se adaptar, mas não protege para sempre contra as mudanças no trabalho.</p>
 </div></section>
 
 <section id="meuano"><div class="wrap"><div class="col">
@@ -582,14 +589,14 @@
 </ol>
 <div class="resp" aria-live="polite">
 <p class="espera" data-k="x">Responda as 7 para ver o seu ano.</p>
-<div class="res" data-k="-1" hidden><p class="ano">Você vive em: antes de 2022 · nível AL1</p><p>O mundo está em dezembro de 2026: faltam 6 fases para você chegar lá.</p><p><b>Próximo passo (2022, "Responda para mim."):</b> abra uma IA de conversa e peça uma coisa real do seu trabalho desta semana, não uma curiosidade.</p></div>
-<div class="res" data-k="0" hidden><p class="ano">Você vive em: 2022 ("Responda para mim.") · nível AL2</p><p>O mundo está em dezembro de 2026: faltam 5 fases para você chegar lá.</p><p><b>Próximo passo (2023, "Produza para mim."):</b> monte um pedido com contexto, exemplo e formato de saída, e guarde os que funcionam numa pasta de pedidos.</p><p>Comece por: <a href="https://inematds.github.io/prompts10x/guia/" target="_blank" rel="noopener">Prompts 10x</a></p></div>
-<div class="res" data-k="1" hidden><p class="ano">Você vive em: 2023 ("Produza para mim.") · nível AL2</p><p>O mundo está em dezembro de 2026: faltam 4 fases para você chegar lá.</p><p><b>Próximo passo (2024, "Aprenda sobre o meu negócio."):</b> crie um assistente com 3 a 5 documentos do seu trabalho e faça a ele as perguntas que os clientes fazem a você.</p><p>Comece por: <a href="https://inematds.github.io/nod-n8n/guia/" target="_blank" rel="noopener">Nod, o agente pessoal da n8n</a></p></div>
-<div class="res" data-k="2" hidden><p class="ano">Você vive em: 2024 ("Aprenda sobre o meu negócio.") · nível AL2</p><p>O mundo está em dezembro de 2026: faltam 3 fases para você chegar lá.</p><p><b>Próximo passo (2025, "Construa para mim."):</b> peça a um agente de código (Claude Code ou Codex) uma ferramenta pequena que você usaria amanhã, e confira o que ele fez.</p><p>Comece por: <a href="https://inematds.github.io/vibe-coding/" target="_blank" rel="noopener">Vibe Coding na Prática (curso)</a></p></div>
-<div class="res" data-k="3" hidden><p class="ano">Você vive em: 2025 ("Construa para mim.") · nível AL3</p><p>O mundo está em dezembro de 2026: faltam 2 fases para você chegar lá.</p><p><b>Próximo passo (2026, "Trabalhe para mim."):</b> escolha uma rotina semanal que dá para conferir (relatório, resumo, cobrança de pendência) e deixe um agente fazer, com você conferindo.</p><p>Comece por: <a href="https://inematds.github.io/os-agentes/guia/" target="_blank" rel="noopener">/os-agentes</a> · <a href="https://inematds.github.io/jarvis-painel/guia/" target="_blank" rel="noopener">Painel do seu Jarvis</a></p></div>
-<div class="res" data-k="4" hidden><p class="ano">Você vive em: 2026 ("Trabalhe para mim.") · nível AL4</p><p>O mundo está em dezembro de 2026: falta 1 fase para você chegar lá.</p><p><b>Próximo passo (dez/2026, "Opere por mim."):</b> antes de soltar um operador nos seus arquivos, teste-o numa bancada de mentira e veja o que ele faria.</p><p>Comece por: <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">Skydive ou Skynet?</a> · <a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Hover, o operador aberto</a></p></div>
-<div class="res" data-k="5" hidden><p class="ano">Você vive em: dez/2026 ("Opere por mim.") · nível AL4</p><p>Você está em dia com dezembro de 2026.</p><p><b>Próximo passo (2027?, "Resolva e melhore sozinho."):</b> escreva um objetivo com o critério de pronto e as regras que a IA não pode mudar, e guarde a última palavra com você.</p><p>Comece por: <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Controle AL6</a> · <a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Placar 2027</a></p></div>
-<div class="res" data-k="6" hidden><p class="ano">Você vive em: 2027? ("Resolva e melhore sozinho.") · nível AL5</p><p>Você já está à frente do mundo: entrega objetivos inteiros. Cuide das travas.</p><p>Comece por: <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Controle AL6</a></p></div>
+<div class="res" data-k="-1" hidden><p class="ano">Você vive em: antes de 2022 · nível AL1 · perfil Consumidor</p><p>O mundo está em dezembro de 2026: faltam 6 fases para você chegar lá.</p><p><b>Próximo passo (2022, "Responda para mim."):</b> abra uma IA de conversa e peça uma coisa real do seu trabalho desta semana, não uma curiosidade.</p></div>
+<div class="res" data-k="0" hidden><p class="ano">Você vive em: 2022 ("Responda para mim.") · nível AL2 · perfil Consumidor</p><p>O mundo está em dezembro de 2026: faltam 5 fases para você chegar lá.</p><p><b>Próximo passo (2023, "Produza para mim."):</b> monte um pedido com contexto, exemplo e formato de saída, e guarde os que funcionam numa pasta de pedidos.</p><p>Comece por: <a href="https://inematds.github.io/prompts10x/guia/" target="_blank" rel="noopener">Prompts 10x</a></p></div>
+<div class="res" data-k="1" hidden><p class="ano">Você vive em: 2023 ("Produza para mim.") · nível AL2 · perfil Consumidor</p><p>O mundo está em dezembro de 2026: faltam 4 fases para você chegar lá.</p><p><b>Próximo passo (2024, "Aprenda sobre o meu negócio."):</b> crie um assistente com 3 a 5 documentos do seu trabalho e faça a ele as perguntas que os clientes fazem a você.</p><p>Comece por: <a href="https://inematds.github.io/nod-n8n/guia/" target="_blank" rel="noopener">Nod, o agente pessoal da n8n</a></p></div>
+<div class="res" data-k="2" hidden><p class="ano">Você vive em: 2024 ("Aprenda sobre o meu negócio.") · nível AL2 · perfil Consumidor</p><p>O mundo está em dezembro de 2026: faltam 3 fases para você chegar lá.</p><p><b>Próximo passo (2025, "Construa para mim."):</b> peça a um agente de código (Claude Code ou Codex) uma ferramenta pequena que você usaria amanhã, e confira o que ele fez.</p><p>Comece por: <a href="https://inematds.github.io/vibe-coding/" target="_blank" rel="noopener">Vibe Coding na Prática (curso)</a></p></div>
+<div class="res" data-k="3" hidden><p class="ano">Você vive em: 2025 ("Construa para mim.") · nível AL3 · perfil Construtor</p><p>O mundo está em dezembro de 2026: faltam 2 fases para você chegar lá.</p><p><b>Próximo passo (2026, "Trabalhe para mim."):</b> escolha uma rotina semanal que dá para conferir (relatório, resumo, cobrança de pendência) e deixe um agente fazer, com você conferindo.</p><p>Comece por: <a href="https://inematds.github.io/os-agentes/guia/" target="_blank" rel="noopener">/os-agentes</a> · <a href="https://inematds.github.io/jarvis-painel/guia/" target="_blank" rel="noopener">Painel do seu Jarvis</a></p></div>
+<div class="res" data-k="4" hidden><p class="ano">Você vive em: 2026 ("Trabalhe para mim.") · nível AL4 · perfil Orquestrador</p><p>O mundo está em dezembro de 2026: falta 1 fase para você chegar lá.</p><p><b>Próximo passo (dez/2026, "Opere por mim."):</b> antes de soltar um operador nos seus arquivos, teste-o numa bancada de mentira e veja o que ele faria.</p><p>Comece por: <a href="https://inematds.github.io/skydive-ou-skynet/guia/" target="_blank" rel="noopener">Skydive ou Skynet?</a> · <a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Hover, o operador aberto</a></p></div>
+<div class="res" data-k="5" hidden><p class="ano">Você vive em: dez/2026 ("Opere por mim.") · nível AL4 · perfil Orquestrador</p><p>Você está em dia com dezembro de 2026.</p><p><b>Próximo passo (2027?, "Resolva e melhore sozinho."):</b> escreva um objetivo com o critério de pronto e as regras que a IA não pode mudar, e guarde a última palavra com você.</p><p>Comece por: <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Controle AL6</a> · <a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Placar 2027</a></p></div>
+<div class="res" data-k="6" hidden><p class="ano">Você vive em: 2027? ("Resolva e melhore sozinho.") · nível AL5 · perfil Orquestrador</p><p>Você já está à frente do mundo: entrega objetivos inteiros. Cuide das travas.</p><p>Comece por: <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Controle AL6</a></p></div>
 <p class="pulo" hidden>Você já faz coisas de fases mais à frente, mas pulou um degrau antes. Firme primeiro o degrau que faltou.</p>
 <p class="mut esc">Diagnóstico tarefa por tarefa: <a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Escada 2028</a>. Quer o plano de 4 semanas? <a href="#comecar">Copie o pedido</a>.</p>
 </div>
@@ -619,21 +626,50 @@ function mostra(){
 
 <section id="horizonte"><div class="wrap">
 <p class="kicker">Para onde vamos</p>
-<h2>2027, 2028 e 2030: o que foi previsto e o que você faz agora</h2>
-<p class="sub">Nada aqui é fato. Cada previsão diz quem previu e quando; 2027 como fase é hipótese do INEMA.</p>
+<h2>2027, 2028, 2030 e depois: o que foi previsto e o que você faz agora</h2>
+<p class="sub">Nada aqui é fato. Cada previsão diz quem previu e quando; A fase de 2027 e o cenário de 2032 em diante são hipóteses do INEMA. 2028, 2030 e 2032+ trazem uma pergunta para conferir quando a data chegar.</p>
+<h3 style="margin-top:36px">Por que desta vez é diferente</h3>
+<p class="mut">Leitura do INEMA.</p>
+<div class="tabela-wrap tw2" style="margin-top:14px">
+<table class="tabela t2">
+<thead><tr><th>A tecnologia de antes</th><th>A IA de agora</th></tr></thead>
+<tbody>
+<tr><td>Ampliava a capacidade da pessoa</td><td>Pode superar uma pessoa em algumas tarefas de raciocínio</td></tr>
+<tr><td>Dependia do raciocínio humano</td><td>Pode tomar decisões do dia a dia da operação</td></tr>
+<tr><td>Automatizava uma tarefa específica</td><td>Pode atuar em várias áreas ao mesmo tempo</td></tr>
+<tr><td>Criava profissões novas</td><td>Pode automatizar também as profissões novas</td></tr>
+<tr><td>Aumentava a produtividade de cada um</td><td>Pode assumir o processo inteiro</td></tr>
+</tbody>
+</table>
+</div>
+<h3 style="margin-top:36px">A pressão para automatizar</h3>
+<p class="mut">Leitura do INEMA: cada elo puxa o seguinte, e esperar não segura a corrente.</p>
+<ol class="cadeia">
+<li>A IA fica boa o bastante numa tarefa</li><li>O custo dessa tarefa cai</li><li>Empresas operam com menos gente</li><li>Os preços delas baixam</li><li>Os concorrentes precisam automatizar também</li><li>Cai a procura por trabalho humano naquela tarefa</li><li>Setores inteiros se reorganizam</li>
+</ol>
+<p class="mut" style="margin-top:12px">O custo da IA não é só o do modelo: pôr para funcionar, supervisionar e corrigir erros entra na conta. Mesmo assim, a concorrência acelera tudo.</p>
 <div class="horiz">
 <article class="hz"><p class="hz-ano">2027</p><h3>A IA começa a pesquisar a própria IA</h3>
 <p class="prev"><span>Previsão</span> AI Futures Project (autores do AI 2027), 10/11/2026: todos os autores passaram a ver como provável, em 2027, um pesquisador de IA sobre-humano. <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Ver no Relógio 2027</a></p>
+<p><em>Leitura do INEMA: quanto mais saúde, segurança, infraestrutura e economia dependerem da IA, mais caro fica desligá-la. Por isso as travas vêm antes da autonomia.</em></p>
 <p><b>O que você faz:</b> entregar objetivos com critério de pronto e manter as travas que a IA não pode mudar.</p>
 <ul class="lk"><li><a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">Placar 2027: 10 previsões com data de conferir</a></li><li><a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Relógio 2027: refaça as contas e meça a sua semana</a></li><li><a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Controle AL6: a IA melhora, quem decide é você</a></li></ul></article>
 <article class="hz"><p class="hz-ano">2028</p><h3>O trabalho de escritório na mira</h3>
 <p class="prev"><span>Previsão</span> AI Futures Project, 10/11/2026: de 35% a 65% de chance de uma IA que automatiza todo o trabalho de escritório antes de 2028. <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Ver no Relógio 2027</a></p>
+<p><em>Leitura do INEMA: as primeiras tarefas expostas são escrever código, fechar contas, analisar pedidos de seguro, atender e vender por telefone ou chat, e revisar documentos jurídicos.</em></p>
+<p class="conf"><b>Conferir em 2028:</b> a IA virou tema central da política e da economia?</p>
 <p><b>O que você faz:</b> estar do lado de quem comanda a IA, com cada tarefa sua um degrau acima.</p>
 <ul class="lk"><li><a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Escada 2028: descubra o seu degrau AL1–AL5</a></li><li><a href="https://inematds.github.io/ia2028alerta/" target="_blank" rel="noopener">Alerta IA 2028: a IA que melhora a si mesma</a></li></ul></article>
 <article class="hz"><p class="hz-ano">2030</p><h3>As profissões de quem comanda a IA</h3>
 <p class="prev"><span>Previsão</span> Bill Gates, em entrevista ao Decoder (The Verge): uma transição de uns 20 anos, com IA e robôs, com ganhadores e perdedores. <em>Leitura do INEMA: 2030 fica no começo dessa transição, não no fim.</em> <a href="https://inematds.github.io/revolucao-2-20/guia/" target="_blank" rel="noopener">Ver na Revolução 2·20</a></p>
+<p class="conf"><b>Conferir em 2030:</b> como estão o emprego e os incidentes de segurança com IA?</p>
 <p><b>O que você faz:</b> ter um papel que a IA não ocupa sozinha: decidir, conferir, ensinar e responder pelo resultado.</p>
 <ul class="lk"><li><a href="https://inematds.github.io/profissional-2030/" target="_blank" rel="noopener">Profissional 2030: consultor, auditor, mentor e treinador de IA</a></li><li><a href="https://inematds.github.io/pha2030-aula/" target="_blank" rel="noopener">PHA 2030: preparar pessoas e empresas para adotar IA</a></li><li><a href="https://inematds.github.io/revolucao-2-20/guia/" target="_blank" rel="noopener">Revolução 2·20: os prazos de Gates</a></li></ul></article>
+<article class="hz"><p class="hz-ano">2032+</p><h3>Os robôs chegam ao trabalho físico</h3>
+<p class="prev"><span>Hipótese</span> Leitura do INEMA: depois do escritório, robôs e humanoides levam a automação a obras, campo, fábrica, logística e até cirurgia. Vem um período de turbulência, com emprego e renda mudando antes de comida, moradia e saúde ficarem mais baratas, e depois uma reorganização econômica que pode chegar à abundância. Se trabalhar virar opção, a pergunta passa a ser onde cada um acha propósito.</p>
+<p class="conf"><b>Conferir:</b> bens e serviços básicos já estão ficando mais baratos por causa de IA e robôs?</p>
+<p><b>O que você faz:</b> aprender a ensinar e supervisionar robôs: dar a tarefa, conferir no simulador e só depois soltar no mundo real.</p>
+<ul class="lk"><li><a href="https://inematds.github.io/robot/" target="_blank" rel="noopener">Robótica do Zero ao Expert (curso)</a></li><li><a href="https://inematds.github.io/HG1" target="_blank" rel="noopener">Academia de Humanoides (HG1)</a></li><li><a href="https://inematds.github.io/FTH/" target="_blank" rel="noopener">FTH: formação em humanoides</a></li><li><a href="https://inematds.github.io/vla-mastery/" target="_blank" rel="noopener">VLA Mastery: IA que vê, entende e age</a></li><li><a href="https://inematds.github.io/robotica-real2sim/guia/" target="_blank" rel="noopener">Real2Sim: da foto da mesa ao gêmeo de simulação</a></li><li><a href="https://inematds.github.io/robotica-so101/guia/" target="_blank" rel="noopener">SO-101: o braço robótico no simulador antes do real</a></li></ul></article>
 </div>
 </div></section>
 
@@ -671,6 +707,7 @@ function mostra(){
 <ul class="lista">
 <li><div><strong>2027 como fase e o nível AL6</strong><span>hipótese do INEMA.</span></div></li>
 <li><div><strong>2028 e 2030</strong><span>previsões de terceiros, com quem previu e quando.</span></div></li>
+<li><div><strong>2032+</strong><span>hipótese do INEMA sobre robôs e trabalho físico, sem data de terceiros.</span></div></li>
 <li><div><strong>A ligação ano → nível AL</strong><span>leitura do INEMA, a partir da Escada 2028.</span></div></li>
 </ul>
 </div>
@@ -713,7 +750,7 @@ function mostra(){
 <div class="bloco">
 <h3>O Roadmap não promete</h3>
 <ul class="lista">
-<li><div><strong>Acertar o futuro.</strong><span>2027 é hipótese; 2028 e 2030 são previsões de terceiros.</span></div></li>
+<li><div><strong>Acertar o futuro.</strong><span>2027 e 2032+ são hipóteses; 2028 e 2030 são previsões de terceiros.</span></div></li>
 <li><div><strong>Medir a sua produtividade.</strong><span>Ele mostra o que você já faz com a IA, não quanto você rende.</span></div></li>
 <li><div><strong>Dizer que uma ferramenta é segura.</strong><span>Agentes e operadores, você testa antes, separado do que importa.</span></div></li>
 </ul>

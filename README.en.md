@@ -8,7 +8,7 @@
 
 Are you still just chatting with AI? In four years, it went from **answering questions** to **doing work and operating a computer for you**.
 Roadmap 2027 is a free kit from INEMA that shows what we did with AI each year from 2022 to December 2026,
-tells you **which year of AI you stopped at** and what to do next, and looks ahead to 2027, 2028, and 2030.
+tells you **which year of AI you stopped at** and what to do next, and looks ahead to 2027, 2028, 2030, and beyond (robots doing physical work, 2032+).
 
 | Year | The command of the time | What we wanted |
 |---|---|---|
@@ -39,7 +39,7 @@ Go from an empty folder to a working kit with the Claude Code or Codex prompts i
 | 1 | View the 2022 → 2027 timeline | `python3 -m kit linha` | 🧠 You |
 | 2 | Answer the 7 questions to find out which year of AI you’re in | `python3 -m kit meuano` | 🧠 You + ⚙️ kit |
 | 3 | Take the suggested next step and try the INEMA project for that phase | The link shown by the kit | 🧠 You |
-| 4 | See where we’re headed in 2027, 2028, and 2030 | `python3 -m kit horizonte` | 🧠 You |
+| 4 | See where we’re headed in 2027, 2028, 2030, and 2032+, and what to check at each date | `python3 -m kit horizonte` | 🧠 You |
 | 5 | If you don’t have a terminal, paste the prompt into your AI. It will ask the questions and create a 4-week plan | `python3 -m kit pedido` | 🤖 Your AI |
 | 6 | Assess your tasks one by one using levels AL1–AL5 | [Escada 2028](https://inematds.github.io/futuro2028/guia/) | 🧠 You + 🤖 AI |
 | 7 | Take the assessment again in 3 months to see if you’ve moved up a phase | `python3 -m kit meuano` | 🧠 You |
@@ -51,7 +51,7 @@ git clone https://github.com/inematds/roadmap2027 && cd roadmap2027
 python3 -m kit meuano                       # 7 questions, answer s or n
 python3 -m kit meuano --respostas sssnnnn   # same assessment with answers supplied upfront
 python3 -m kit horizonte
-python3 -m unittest discover -s tests       # 19 tests
+python3 -m unittest discover -s tests       # 22 tests
 ```
 
 Example output
@@ -67,10 +67,10 @@ pequena que você usaria amanhã, e confira o que ele fez.
 
 | File or command | What it contains or does |
 |---|---|
-| `kit/dados.py` | The single source for the 7 phases, their dated milestones and sources, the questions, the next steps, and the outlook for 2027, 2028, and 2030 |
+| `kit/dados.py` | The single source for the 7 phases, their dated milestones and sources, the questions, the next steps, the profiles (Consumer, Builder, Orchestrator), and the outlook for 2027, 2028, 2030, and 2032+ |
 | `python3 -m kit linha` | Shows the timeline and the AL level for each phase |
 | `python3 -m kit meuano` | Asks 7 questions and tells you your “AI year,” how many steps remain, and what to do next |
-| `python3 -m kit horizonte` | Shows who predicted what for 2027, 2028, and 2030, when they made their predictions, and what INEMA already has |
+| `python3 -m kit horizonte` | Shows why this time is different, the pressure to automate, and who predicted what for 2027, 2028, 2030, and 2032+, when, what to check, and what INEMA already has |
 | `python3 -m kit pedido` | Gives you a prompt to paste into Claude, ChatGPT, or Gemini |
 | `LINHA.md` | The same content in text form, with source links. Generate it with `python3 -m kit markdown > LINHA.md` |
 
@@ -80,7 +80,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
   that uses your work documents (2024), you’re in 2023. The kit tells you which step you skipped.
 - The world is at **December 2026** (Skydive and AI agents that operate PCs). The kit counts how many phases you have left to get there.
 - The AL levels come from [Escada 2028](https://github.com/inematds/futuro2028). INEMA mapped each year to a level.
-  The link between 2027 and AL6 is a hypothesis. The forecasts for 2028 and 2030 come from third parties and include their names and dates.
+  2027, 2032+, AL6, and the profiles are INEMA’s hypotheses or assessments. The forecasts for 2028 and 2030 come from third parties and include their names and dates.
 
 ## Sources
 

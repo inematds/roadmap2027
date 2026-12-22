@@ -14,7 +14,7 @@ kit/dados.py  ──►  kit/roadmap.py  ──►  python3 -m kit linha | horiz
   marcos, perguntas, avaliar, relatorio,        └─► LINHA.md (gerado)
   horizonte)        pedido, markdown)
                          ▲
-                tests/test_kit.py (19 testes)
+                tests/test_kit.py (22 testes)
 ```
 
 ## 2. Antes de começar
@@ -29,10 +29,10 @@ kit/dados.py  ──►  kit/roadmap.py  ──►  python3 -m kit linha | horiz
 roadmap2027/
 ├── kit/
 │   ├── __init__.py      vazio: marca a pasta como pacote
-│   ├── dados.py         a fonte única: ESCADA (AL1–AL6), ERAS (7 fases), HORIZONTE (2027/2028/2030), links
+│   ├── dados.py         a fonte única: ESCADA (AL1–AL6), PERFIS, DIFERENTE, PRESSAO, ERAS (7 fases), HORIZONTE (2027/2028/2030/2032+), links
 │   ├── roadmap.py       a lógica: linha(), horizonte(), avaliar(), relatorio(), pedido(), markdown()
 │   └── __main__.py      a linha de comando: python3 -m kit <comando>
-├── tests/test_kit.py    19 testes (dados, regra do "ano", linha de comando, LINHA.md em dia)
+├── tests/test_kit.py    22 testes (dados, perfis, regra do "ano", linha de comando, LINHA.md em dia)
 ├── LINHA.md             gerado por python3 -m kit markdown
 └── guia/                a página (landing + guia), sem nenhum comando
 ```
@@ -50,7 +50,7 @@ Conferência: `ls kit` → `__init__.py`
 
 ### Passo 2 — A fonte única `kit/dados.py` · 🤖 Claude Code/Codex + 🧠 você confere as fontes
 
-Arquivo completo no repo: [`kit/dados.py`](kit/dados.py) (194 linhas). A forma de cada fase:
+Arquivo completo no repo: [`kit/dados.py`](kit/dados.py) (255 linhas). A forma de cada fase:
 
 ```python
 {
@@ -73,7 +73,7 @@ Prompt:
 Crie kit/dados.py com: ESCADA (AL1..AL6, AL6 = hipótese), ERAS (7 fases na ordem 2022, 2023, 2024, 2025, 2026,
 dez/2026, 2027?) com os campos id, ano, comando, verbo, hype, desejo, al, marcos (data, o quê, url https),
 pergunta (sim/não, sobre o que a pessoa já faz), proximo (uma ação concreta) e inema (nome, url github.io);
-HORIZONTE para 2027, 2028 e 2030 com previsoes (quem e quando, o quê, url), inema e voce; HOJE = "dez2026";
+PERFIS (Consumidor, Construtor, Orquestrador; um "perfil" em cada fase), DIFERENTE (antes × agora), PRESSAO (a corrente da automação); HORIZONTE para 2027, 2028, 2030 e 2032+ (hipótese) com previsoes (quem e quando, o quê, url), leitura, conferir, inema e voce; HOJE = "dez2026";
 as funções era(eid) e indice(eid). Não invente data: deixe TODO onde eu preciso conferir a fonte.
 ```
 
@@ -81,7 +81,7 @@ Conferência: `python3 -c "from kit.dados import ERAS; print(len(ERAS))"` → `7
 
 ### Passo 3 — A lógica `kit/roadmap.py` · 🤖 Claude Code/Codex
 
-Arquivo completo: [`kit/roadmap.py`](kit/roadmap.py) (126 linhas). O que importa é a regra do ano:
+Arquivo completo: [`kit/roadmap.py`](kit/roadmap.py) (152 linhas). O que importa é a regra do ano:
 
 ```python
 ate = -1
@@ -138,7 +138,7 @@ e **Cli** (cada comando, resposta inválida, pedido com 7 perguntas, LINHA.md ig
 python3 -m unittest discover -s tests
 ```
 
-Conferência: → `Ran 19 tests ... OK`
+Conferência: → `Ran 22 tests ... OK`
 
 ### Passo 7 — O guia · 🤖 skill `projetos-landing-guia`
 

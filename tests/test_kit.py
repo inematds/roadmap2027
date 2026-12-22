@@ -5,7 +5,7 @@ from contextlib import redirect_stdout
 
 from kit import roadmap
 from kit.__main__ import main
-from kit.dados import ERAS, HORIZONTE, ESCADA, indice, HOJE
+from kit.dados import ERAS, HORIZONTE, ESCADA, PERFIS, DIFERENTE, PRESSAO, indice, HOJE
 
 
 def run(*args):
@@ -39,16 +39,38 @@ class Dados(unittest.TestCase):
         self.assertEqual(niveis, sorted(niveis))
 
     def test_horizonte_2027_2028_2030_com_quem_previu(self):
-        self.assertEqual([h["ano"] for h in HORIZONTE], ["2027", "2028", "2030"])
+        self.assertEqual([h["ano"] for h in HORIZONTE], ["2027", "2028", "2030", "2032+"])
         for h in HORIZONTE:
-            self.assertTrue(h["previsoes"] and h["inema"] and h["voce"])
+            self.assertTrue(h["inema"] and h["voce"])
+            # sem previsão de terceiros, só como hipótese do INEMA, com a leitura escrita
+            if not h["previsoes"]:
+                self.assertTrue(h.get("hipotese") and h.get("leitura"), h["ano"])
             for quem, oque, url in h["previsoes"]:
                 self.assertTrue(quem and oque and url.startswith("https://"))
 
     def test_links_inema_sao_github_io(self):
-        for e in ERAS:
-            for _, url in e["inema"]:
+        for item in ERAS + HORIZONTE:
+            for _, url in item["inema"]:
                 self.assertRegex(url, r"^https://inematds\.github\.io/")
+
+    def test_perfil_de_cada_fase_existe_e_nao_volta(self):
+        ordem = list(PERFIS)
+        self.assertEqual(ordem, ["Consumidor", "Construtor", "Orquestrador"])
+        niveis = [ordem.index(e["perfil"]) for e in ERAS]
+        self.assertEqual(niveis, sorted(niveis))
+
+    def test_diferente_e_pressao(self):
+        self.assertEqual(len(DIFERENTE), 5)
+        for antes, agora in DIFERENTE:
+            self.assertTrue(antes and agora)
+        self.assertGreaterEqual(len(PRESSAO), 5)
+
+    def test_datas_de_conferir(self):
+        com = [h["ano"] for h in HORIZONTE if h.get("conferir")]
+        self.assertEqual(com, ["2028", "2030", "2032+"])
+        for h in HORIZONTE:
+            if h.get("conferir"):
+                self.assertTrue(h["conferir"].endswith("?"))
 
     def test_toda_fase_tem_pergunta_e_proximo(self):
         for e in ERAS:
@@ -100,12 +122,16 @@ class Cli(unittest.TestCase):
     def test_horizonte(self):
         rc, out = run("horizonte")
         self.assertIn("2030", out)
+        self.assertIn("2032+", out)
+        self.assertIn("desta vez é diferente", out)
+        self.assertIn("conferir:", out)
         self.assertIn("Previsão não é fato", out)
 
     def test_meuano(self):
         rc, out = run("meuano", "--respostas", "sssnnnn")
         self.assertEqual(rc, 0)
         self.assertIn("Você vive em: 2024", out)
+        self.assertIn("perfil Consumidor", out)
         self.assertIn("Próximo passo (2025", out)
 
     def test_meuano_respostas_invalidas(self):

@@ -4,7 +4,7 @@ Regras de conteúdo:
 - Toda data de lançamento tem fonte primária ou cobertura conferida (campo `fonte`).
 - O "ano" de cada fase é o ano do HYPE (quando virou assunto de todo mundo), não só a data do lançamento.
 - Os níveis AL são da Escada 2028 (https://github.com/inematds/futuro2028). A ligação ano → nível é leitura do INEMA.
-- 2027 e AL6 são HIPÓTESE, não previsão com data.
+- 2027, 2032+ e AL6 são HIPÓTESE, não previsão com data. Perfis, DIFERENTE e PRESSAO são leitura do INEMA.
 """
 
 ESCADA = {
@@ -16,9 +16,39 @@ ESCADA = {
     "AL6": "a IA melhora o próprio processo (hipótese)",
 }
 
+# Os três perfis (leitura do INEMA): de quem usa o que os outros criaram a quem supervisiona sistemas que rodam sozinhos.
+PERFIS = {
+    "Consumidor": "usa soluções de IA criadas por outros",
+    "Construtor": "cria os próprios sistemas e automatiza tarefas",
+    "Orquestrador": "supervisiona e melhora sistemas que rodam sozinhos",
+}
+
+# Por que desta vez é diferente (leitura do INEMA): (o que a tecnologia fazia antes, o que a IA pode fazer agora).
+DIFERENTE = [
+    ("ampliava a capacidade da pessoa", "pode superar uma pessoa em algumas tarefas de raciocínio"),
+    ("dependia do raciocínio humano", "pode tomar decisões do dia a dia da operação"),
+    ("automatizava uma tarefa específica", "pode atuar em várias áreas ao mesmo tempo"),
+    ("criava profissões novas", "pode automatizar também as profissões novas"),
+    ("aumentava a produtividade de cada um", "pode assumir o processo inteiro"),
+]
+
+# A pressão para automatizar (leitura do INEMA): cada elo puxa o seguinte.
+PRESSAO = [
+    "a IA fica boa o bastante numa tarefa",
+    "o custo de fazer essa tarefa cai",
+    "empresas passam a operar com menos gente",
+    "os preços delas ficam mais baixos",
+    "os concorrentes são obrigados a automatizar também",
+    "cai a procura por trabalho humano naquela tarefa",
+    "setores inteiros se reorganizam",
+]
+PRESSAO_NOTA = ("O custo da IA não é só o do modelo: pôr para funcionar, supervisionar e corrigir erros entra na conta. "
+                "Mesmo assim, a concorrência acelera tudo.")
+
 ERAS = [
     {
         "id": "2022",
+        "perfil": "Consumidor",
         "ano": "2022",
         "comando": "Responda para mim.",
         "verbo": "Responda",
@@ -34,6 +64,7 @@ ERAS = [
     },
     {
         "id": "2023",
+        "perfil": "Consumidor",
         "ano": "2023",
         "comando": "Produza para mim.",
         "verbo": "Produza",
@@ -50,6 +81,7 @@ ERAS = [
     },
     {
         "id": "2024",
+        "perfil": "Consumidor",
         "ano": "2024",
         "comando": "Aprenda sobre o meu negócio.",
         "verbo": "Aprenda",
@@ -67,6 +99,7 @@ ERAS = [
     },
     {
         "id": "2025",
+        "perfil": "Construtor",
         "ano": "2025",
         "comando": "Construa para mim.",
         "verbo": "Construa",
@@ -84,6 +117,7 @@ ERAS = [
     },
     {
         "id": "2026",
+        "perfil": "Orquestrador",
         "ano": "2026",
         "comando": "Trabalhe para mim.",
         "verbo": "Trabalhe",
@@ -101,6 +135,7 @@ ERAS = [
     },
     {
         "id": "dez2026",
+        "perfil": "Orquestrador",
         "ano": "dez/2026",
         "comando": "Opere por mim.",
         "verbo": "Opere",
@@ -119,6 +154,7 @@ ERAS = [
     },
     {
         "id": "2027",
+        "perfil": "Orquestrador",
         "ano": "2027?",
         "comando": "Resolva e melhore sozinho.",
         "verbo": "Aprimore-se",
@@ -148,6 +184,8 @@ HORIZONTE = [
         "inema": [("Placar 2027: 10 previsões com data de conferir", "https://inematds.github.io/placar-ia-2027/guia/"),
                   ("Relógio 2027: refaça as contas e meça a sua semana", "https://inematds.github.io/relogio-2027/guia/"),
                   ("Controle AL6: a IA melhora, quem decide é você", "https://inematds.github.io/controle-al6/guia/")],
+        "leitura": ("Leitura do INEMA: quanto mais saúde, segurança, infraestrutura e economia dependerem da IA, "
+                    "mais caro fica desligá-la. Por isso as travas vêm antes da autonomia."),
         "voce": "Entregar objetivos com critério de pronto e manter as travas que a IA não pode mudar.",
     },
     {
@@ -160,6 +198,9 @@ HORIZONTE = [
         ],
         "inema": [("Escada 2028: descubra o seu degrau AL1–AL5", "https://inematds.github.io/futuro2028/guia/"),
                   ("Alerta IA 2028: a IA que melhora a si mesma", "https://inematds.github.io/ia2028alerta/")],
+        "leitura": ("Leitura do INEMA: as primeiras tarefas expostas são escrever código, fechar contas, analisar pedidos de seguro, "
+                    "atender e vender por telefone ou chat, e revisar documentos jurídicos."),
+        "conferir": "A IA virou tema central da política e da economia?",
         "voce": "Estar do lado de quem comanda a IA: cada tarefa sua um degrau acima.",
     },
     {
@@ -174,7 +215,26 @@ HORIZONTE = [
                   ("PHA 2030: preparar pessoas e empresas para adotar IA", "https://inematds.github.io/pha2030-aula/"),
                   ("Revolução 2·20: os prazos de Gates", "https://inematds.github.io/revolucao-2-20/guia/")],
         "leitura": "Leitura do INEMA: 2030 fica no começo dessa transição, não no fim.",
+        "conferir": "Como estão o emprego e os incidentes de segurança com IA?",
         "voce": "Ter um papel que a IA não ocupa sozinha: decidir, conferir, ensinar e responder pelo resultado.",
+    },
+    {
+        "ano": "2032+",
+        "titulo": "Os robôs chegam ao trabalho físico (hipótese)",
+        "hipotese": True,
+        "previsoes": [],
+        "leitura": ("Hipótese do INEMA: depois do escritório, robôs e humanoides levam a automação a obras, campo, fábrica, "
+                    "logística e até cirurgia. Vem um período de turbulência, com emprego e renda mudando antes de comida, "
+                    "moradia e saúde ficarem mais baratas, e depois uma reorganização econômica que pode chegar à abundância. "
+                    "Se trabalhar virar opção, a pergunta passa a ser onde cada um acha propósito."),
+        "conferir": "Bens e serviços básicos já estão ficando mais baratos por causa de IA e robôs?",
+        "inema": [("Robótica do Zero ao Expert (curso)", "https://inematds.github.io/robot/"),
+                  ("Academia de Humanoides (HG1)", "https://inematds.github.io/HG1"),
+                  ("FTH: formação em humanoides", "https://inematds.github.io/FTH/"),
+                  ("VLA Mastery: IA que vê, entende e age", "https://inematds.github.io/vla-mastery/"),
+                  ("Real2Sim: da foto da mesa ao gêmeo de simulação", "https://inematds.github.io/robotica-real2sim/guia/"),
+                  ("SO-101: o braço robótico no simulador antes do real", "https://inematds.github.io/robotica-so101/guia/")],
+        "voce": "Aprender a ensinar e supervisionar robôs: dar a tarefa, conferir no simulador e só depois soltar no mundo real.",
     },
 ]
 
