@@ -43,6 +43,7 @@ Go from an empty folder to a working kit with the Claude Code or Codex prompts i
 | 5 | If you don’t have a terminal, paste the prompt into your AI. It will ask the questions and create a 4-week plan | `python3 -m kit pedido` | 🤖 Your AI |
 | 6 | Assess your tasks one by one using levels AL1–AL5 | [Escada 2028](https://inematds.github.io/futuro2028/guia/) | 🧠 You + 🤖 AI |
 | 7 | Take the assessment again in 3 months to see if you’ve moved up a phase | `python3 -m kit meuano` | 🧠 You |
+| 8 | Train for 2027: paste one of the three big prompts and check the result | [`kit/TREINO-2027.en.md`](kit/TREINO-2027.en.md) | 🧠 You + 🤖 your AI |
 
 ## Get started in 1 minute
 
@@ -72,6 +73,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
 | `python3 -m kit meuano` | Asks 7 questions and tells you your “AI year,” how many steps remain, and what to do next |
 | `python3 -m kit horizonte` | Shows why this time is different, the pressure to automate, and who predicted what for 2027, 2028, 2030, and 2032+, when, what to check, and what INEMA already has |
 | `python3 -m kit pedido` | Gives you a prompt to paste into Claude, ChatGPT, or Gemini |
+| `kit/TREINO-2027.en.md` | three ready-made prompts to practice for 2027 now: a game to play with friends, a week of work, and "show your work" |
 | `LINHA.md` | The same content in text form, with source links. Generate it with `python3 -m kit markdown > LINHA.md` |
 
 ## How the kit determines your year

@@ -371,7 +371,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Sections"><a href="#jeitos">Timeline</a><a href="#meuano">Your year</a><a href="#horizonte">2027–2032+</a><a href="#comecar">In practice</a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">Timeline</a><a href="#meuano">Your year</a><a href="#horizonte">2027–2032+</a><a href="#treino">2027 training</a><a href="#comecar">In practice</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
 </div></div>
 
@@ -682,6 +682,50 @@ function mostra(){
 
 
 
+<section id="treino"><div class="wrap"><div class="col">
+<p class="kicker">2027 Training</p>
+<h2>Six bets for 2027 and three prompts to test the future this week</h2>
+<p class="sub">These are predictions going around among people who build with AI. Nobody knows which ones will come true.</p>
+<ol class="tres" style="margin-bottom:26px">
+<li><p>Someone with no coding skills makes a game better than the big studios', with over a million people playing at the same time</p></li>
+<li><p>AI uses the computer too fast for you to keep up</p></li>
+<li><p>You hire AI employees instead of handing out tasks</p></li>
+<li><p>AI works nonstop</p></li>
+<li><p>One person makes a studio-quality animated film</p></li>
+<li><p>The best video editors manage the agents that do the editing</p></li>
+</ol>
+<p>What has already been measured: AI can finish bigger and bigger tasks on its own. METR measures that size in the hours a person would need. It doubles about every 3.6 months. In March 2025 it was about 1 hour. If the pace keeps up, it reaches 200 hours in July 2027.</p>
+<p class="mut">These are programming, AI research, and security tasks, with a 50% success rate. METR itself warns that this is a simple projection that only holds if the pace doesn't change. Source: <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">METR, Nov 20, 2026</a>.</p>
+<h3 style="margin-top:32px">1. A game to play with your friends</h3>
+<div class="pedido"><div class="pedido-barra"><p>Replace what's in brackets with your own idea.</p><button class="btn" type="button" data-copia="treino1">Copy</button></div>
+<pre id="treino1">Build [your game idea] as a multiplayer game that opens in the browser.
+I want a link I can send to my friends.
+I need to be able to create a room, invite people, and start the match with them.
+Other people can also create public rooms, see the open rooms, and join one.
+Start with the simplest version that two people can already play. Show it to me, wait for me to test it, and only then build more.
+If you can't publish the link, tell me what's missing instead of pretending you published it.
+Ask for my approval before spending money, using other people's data, or doing anything that can't be undone.</pre></div>
+<h3 style="margin-top:32px">2. A week of work</h3>
+<div class="pedido"><div class="pedido-barra"><p>It lists big jobs. You pick one and start with a first step of about an hour.</p><button class="btn" type="button" data-copia="treino2">Copy</button></div>
+<pre id="treino2">Look at what you already know about my work and ask me whatever is missing.
+Write 10 big requests I could give you today that would keep you busy for a day or a week.
+For each one, tell me: what I get at the end, how I'll know it's done, what could go wrong, an estimate of how much of my usage limit it might use (if you can't tell, say you don't know), and at what point you should stop and check in with me.
+Put the most useful ones for me first, not the longest ones.
+Don't start any of them: I'll pick one, and you'll start with a first step that takes about an hour.
+Ask for my approval before spending money, touching contracts, using customer data, or doing anything that can't be undone.</pre></div>
+<h3 style="margin-top:32px">3. Show your work</h3>
+<div class="pedido"><div class="pedido-barra"><p>One page with the result, what changed, and what the AI didn't check.</p><button class="btn" type="button" data-copia="treino3">Copy</button></div>
+<pre id="treino3">Create a reusable instruction called "Show your work".
+When I ask for it, make a single page, with working links, like this:
+- the finished result front and center;
+- real images of what you started with, what changed, and why;
+- short notes next to the detail they explain;
+- what you couldn't do or didn't check.
+Leave out any private information. Open the page, test every link, and make sure it's readable at normal size before you hand it to me.
+If you can't save the instruction, give me the text so I can keep it. If you can't open the page or test the links, say so clearly.</pre></div>
+<p style="margin-top:24px"><b>Before you let the AI run for longer:</b> start with an hour, then a day. Money, contracts, customer data, and anything that can't be undone only go ahead with your yes.</p>
+</div></div></section>
+
 <section id="importantes"><div class="wrap">
 <p class="kicker">Important questions</p>
 <h2>Three questions before you trust your year</h2>
@@ -885,6 +929,15 @@ var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copie
     try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
   });
 
+  [].slice.call(document.querySelectorAll('[data-copia]')).forEach(function(b2){
+    var o=b2.textContent, p=document.getElementById(b2.getAttribute('data-copia'));
+    b2.addEventListener('click',function(){
+      var a=document.createElement('textarea'), ok2=false; a.value=p.textContent; a.style.position='fixed'; a.style.opacity='0';
+      document.body.appendChild(a); a.select(); try{ ok2=document.execCommand('copy'); }catch(e){} document.body.removeChild(a);
+      if(!ok2){ var r=document.createRange(); r.selectNodeContents(p); var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+      b2.textContent=ok2?T.copiado:T.selecione; setTimeout(function(){ b2.textContent=o; },2500);
+    });
+  });
   var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
       tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
   function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);

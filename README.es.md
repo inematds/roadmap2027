@@ -43,6 +43,7 @@ De una carpeta vacía a un kit en funcionamiento, con los prompts para Claude Co
 | 5 | ¿Sin terminal? Pega la instrucción en tu IA para que te haga las preguntas y prepare el plan de 4 semanas | `python3 -m kit pedido` | 🤖 tu IA |
 | 6 | Diagnóstico tarea por tarea (escalones AL1–AL5) | [Escalera 2028](https://inematds.github.io/futuro2028/guia/) | 🧠 tú + 🤖 IA |
 | 7 | Repetir el diagnóstico dentro de 3 meses y ver si avanzaste una fase | `python3 -m kit meuano` | 🧠 tú |
+| 8 | Entrenar 2027: pegar uno de los tres pedidos grandes y revisar el resultado | [`kit/TREINO-2027.es.md`](kit/TREINO-2027.es.md) | 🧠 tú + 🤖 tu IA |
 
 ## Empezar en 1 minuto
 
@@ -72,6 +73,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
 | `python3 -m kit meuano` | las 7 preguntas → tu «año de la IA», cuántos pasos te faltan y cuál es el siguiente |
 | `python3 -m kit horizonte` | por qué esta vez es diferente, la presión para automatizar y 2027, 2028, 2030 y 2032+: quién predijo qué, cuándo, qué comprobar y qué tiene ya INEMA |
 | `python3 -m kit pedido` | la instrucción para pegar en Claude, ChatGPT o Gemini |
+| `kit/TREINO-2027.es.md` | tres pedidos listos para entrenar 2027 ahora: un juego para jugar con amigos, un trabajo de una semana y "muestra tu trabajo" |
 | `LINHA.md` | el mismo contenido en texto, con los enlaces a las fuentes (generado con `python3 -m kit markdown > LINHA.md`) |
 
 ## Cómo decide el kit tu año

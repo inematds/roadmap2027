@@ -371,7 +371,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">A linha</a><a href="#meuano">Seu ano</a><a href="#horizonte">2027–2032+</a><a href="#comecar">Na prática</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">A linha</a><a href="#meuano">Seu ano</a><a href="#horizonte">2027–2032+</a><a href="#treino">Treino 2027</a><a href="#comecar">Na prática</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 
@@ -673,6 +673,50 @@ function mostra(){
 </div>
 </div></section>
 
+<section id="treino"><div class="wrap"><div class="col">
+<p class="kicker">Treino 2027</p>
+<h2>Seis apostas para 2027 e três pedidos para testar o futuro nesta semana</h2>
+<p class="sub">São previsões que circulam entre quem constrói com IA. Ninguém sabe quais se confirmam.</p>
+<ol class="tres" style="margin-bottom:26px">
+<li><p>Uma pessoa sem programar cria um jogo melhor que os grandes, com mais de um milhão jogando ao mesmo tempo</p></li>
+<li><p>A IA usa o computador rápido demais para você acompanhar</p></li>
+<li><p>Você contrata funcionários de IA em vez de pedir tarefas</p></li>
+<li><p>A IA trabalha sem parar</p></li>
+<li><p>Uma pessoa faz um filme de animação de nível de estúdio</p></li>
+<li><p>Os melhores editores de vídeo mandam nos agentes que editam</p></li>
+</ol>
+<p>O que já foi medido: a IA termina sozinha tarefas cada vez maiores. O METR mede o tamanho em horas que uma pessoa levaria. Esse tamanho dobra a cada 3,6 meses, mais ou menos. Em março de 2025 era cerca de 1 hora. Se o ritmo continuar, chega a 200 horas em julho de 2027.</p>
+<p class="mut">São tarefas de programação, pesquisa de IA e segurança, com 50% de acerto. O próprio METR avisa que é uma projeção simples, que só vale se o ritmo não mudar. Fonte: <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">METR, 20/11/2026</a>.</p>
+<h3 style="margin-top:32px">1. Um jogo para jogar com os amigos</h3>
+<div class="pedido"><div class="pedido-barra"><p>Troque o que está entre colchetes pela sua ideia.</p><button class="btn" type="button" data-copia="treino1">Copiar</button></div>
+<pre id="treino1">Construa [a sua ideia de jogo] como um jogo multijogador que abre no navegador.
+Quero um link para mandar aos meus amigos.
+Eu preciso conseguir criar uma sala, convidar pessoas e começar a partida com elas.
+Outras pessoas também podem criar salas públicas, ver as salas abertas e entrar em uma.
+Comece pela versão mais simples que duas pessoas já consigam jogar. Me mostre, espere o meu teste e só então aumente.
+Se você não conseguir publicar o link, diga o que falta em vez de fingir que publicou.
+Peça a minha autorização antes de gastar dinheiro, usar dados de outras pessoas ou fazer algo que não possa ser desfeito.</pre></div>
+<h3 style="margin-top:32px">2. Um trabalho de uma semana</h3>
+<div class="pedido"><div class="pedido-barra"><p>Ela lista trabalhos grandes. Você escolhe um e começa por um pedaço de uma hora.</p><button class="btn" type="button" data-copia="treino2">Copiar</button></div>
+<pre id="treino2">Olhe o que você já sabe sobre o meu trabalho e me pergunte o que faltar.
+Escreva 10 pedidos grandes que eu poderia te dar hoje e que ocupariam você por um dia ou por uma semana.
+Para cada um, diga: o que eu ganho no fim, como vou saber que ficou pronto, o que pode dar errado, uma estimativa de quanto do meu limite de uso pode gastar (se você não tem como saber, diga que não sabe) e em que ponto você deve parar e me chamar.
+Coloque primeiro os mais úteis para mim, não os mais longos.
+Não comece nenhum: eu escolho um, e você começa por um pedaço de uma hora.
+Peça a minha autorização antes de gastar dinheiro, mexer em contrato, usar dados de clientes ou fazer algo que não dá para desfazer.</pre></div>
+<h3 style="margin-top:32px">3. Mostre o seu trabalho</h3>
+<div class="pedido"><div class="pedido-barra"><p>Uma página com o resultado, o que mudou e o que a IA não conferiu.</p><button class="btn" type="button" data-copia="treino3">Copiar</button></div>
+<pre id="treino3">Crie uma instrução reutilizável chamada "Mostre o seu trabalho".
+Quando eu pedir, faça uma página só, com links que funcionam, assim:
+- o resultado pronto em destaque, no centro;
+- imagens reais do que você recebeu, do que mudou e por quê;
+- notas curtas ao lado do detalhe que elas explicam;
+- o que você não conseguiu fazer ou não conferiu.
+Deixe de fora qualquer informação particular. Abra a página, teste cada link e veja se dá para ler no tamanho normal antes de me entregar.
+Se não puder guardar a instrução, me entregue o texto para eu guardar. Se não puder abrir a página ou testar os links, diga isso claramente.</pre></div>
+<p style="margin-top:24px"><b>Antes de soltar a IA por mais tempo:</b> comece com uma hora, depois um dia. Dinheiro, contrato, dado de cliente e o que não dá para desfazer só saem com o seu sim.</p>
+</div></div></section>
+
 <section id="importantes"><div class="wrap">
 <p class="kicker">Questões importantes</p>
 <h2>Três perguntas antes de confiar no seu ano</h2>
@@ -861,6 +905,15 @@ var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copia
     try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
   });
 
+  [].slice.call(document.querySelectorAll('[data-copia]')).forEach(function(b2){
+    var o=b2.textContent, p=document.getElementById(b2.getAttribute('data-copia'));
+    b2.addEventListener('click',function(){
+      var a=document.createElement('textarea'), ok2=false; a.value=p.textContent; a.style.position='fixed'; a.style.opacity='0';
+      document.body.appendChild(a); a.select(); try{ ok2=document.execCommand('copy'); }catch(e){} document.body.removeChild(a);
+      if(!ok2){ var r=document.createRange(); r.selectNodeContents(p); var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+      b2.textContent=ok2?T.copiado:T.selecione; setTimeout(function(){ b2.textContent=o; },2500);
+    });
+  });
   var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
       tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
   function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);

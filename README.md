@@ -43,6 +43,7 @@ Da pasta vazia ao kit funcionando, com os prompts para o Claude Code ou o Codex:
 | 5 | Sem terminal? Colar o pedido na sua IA, que faz as perguntas e o plano de 4 semanas | `python3 -m kit pedido` | 🤖 sua IA |
 | 6 | Diagnóstico tarefa por tarefa (degraus AL1–AL5) | [Escada 2028](https://inematds.github.io/futuro2028/guia/) | 🧠 você + 🤖 IA |
 | 7 | Refazer daqui a 3 meses e ver se subiu uma fase | `python3 -m kit meuano` | 🧠 você |
+| 8 | Treinar 2027: colar um dos três pedidos grandes e conferir o resultado | [`kit/TREINO-2027.md`](kit/TREINO-2027.md) | 🧠 você + 🤖 sua IA |
 
 ## Começar em 1 minuto
 
@@ -72,6 +73,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
 | `python3 -m kit meuano` | as 7 perguntas → o seu "ano da IA", quantos passos faltam e o próximo |
 | `python3 -m kit horizonte` | por que desta vez é diferente, a pressão para automatizar e 2027, 2028, 2030 e 2032+: quem previu o quê, quando, o que conferir e o que o INEMA já tem |
 | `python3 -m kit pedido` | o pedido para colar no Claude, ChatGPT ou Gemini |
+| `kit/TREINO-2027.md` | três pedidos prontos para treinar 2027 agora: um jogo para jogar com os amigos, um trabalho de uma semana e "mostre o seu trabalho" |
 | `LINHA.md` | o mesmo conteúdo em texto, com os links das fontes (gerado: `python3 -m kit markdown > LINHA.md`) |
 
 ## Como o kit decide o seu ano
