@@ -80,7 +80,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
   com os documentos do trabalho (2024) fica em 2023, e o kit avisa o degrau que você pulou.
 - O mundo está em **dezembro de 2026** (Skydive e operadores de PC). A conta mostra quantas fases faltam até lá.
 - Os níveis AL são da [Escada 2028](https://github.com/inematds/futuro2028). Ligar cada ano a um nível é leitura do
-  INEMA. 2027, 2032+, o AL6 e os perfis são hipótese ou leitura do INEMA; 2028 e 2030 são previsões de terceiros, com nome e data.
+  INEMA. 2027, 2030, 2032+, o AL6 e os perfis são hipótese ou leitura do INEMA; só 2028 traz previsão de terceiros, com nome e data.
 
 ## Fonte
 

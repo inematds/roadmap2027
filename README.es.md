@@ -80,7 +80,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
   con los documentos de tu trabajo (2024), te quedas en 2023 y el kit te indica qué escalón te saltaste.
 - El mundo está en **diciembre de 2026** (Skydive y operadores de PC). El cálculo muestra cuántas fases te faltan para llegar hasta ahí.
 - Los niveles AL proceden de la [Escalera 2028](https://github.com/inematds/futuro2028). La correspondencia entre cada año y un nivel es una interpretación de
-  INEMA. 2027, 2032+, el AL6 y los perfiles son hipótesis o lecturas de INEMA. Para 2028 y 2030 se citan previsiones de terceros, con nombre y fecha.
+  INEMA. 2027, 2030, 2032+, el AL6 y los perfiles son hipótesis o lecturas del INEMA. Solo 2028 incluye una previsión de terceros, con el nombre de la fuente y la fecha.
 
 ## Fuentes
 

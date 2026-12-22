@@ -20,7 +20,7 @@ def main(argv=None):
     p = argparse.ArgumentParser(prog="python3 -m kit", description="Roadmap 2027: em que ano da IA você está?")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("linha", help="a linha do tempo 2022 → 2027")
-    sub.add_parser("horizonte", help="2027, 2028 e 2030: previsões e o que fazer")
+    sub.add_parser("horizonte", help="2027, 2028, 2030 e 2032+: previsões, leituras e o que fazer")
     m = sub.add_parser("meuano", help="7 perguntas: em que ano da IA você vive e o próximo passo")
     m.add_argument("--respostas", help="7 letras s/n na ordem 2022..2027, ex.: sssnnnn")
     sub.add_parser("pedido", help="o pedido para colar na sua IA")

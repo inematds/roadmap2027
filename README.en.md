@@ -80,7 +80,7 @@ pequena que você usaria amanhã, e confira o que ele fez.
   that uses your work documents (2024), you’re in 2023. The kit tells you which step you skipped.
 - The world is at **December 2026** (Skydive and AI agents that operate PCs). The kit counts how many phases you have left to get there.
 - The AL levels come from [Escada 2028](https://github.com/inematds/futuro2028). INEMA mapped each year to a level.
-  2027, 2032+, AL6, and the profiles are INEMA’s hypotheses or assessments. The forecasts for 2028 and 2030 come from third parties and include their names and dates.
+  2027, 2030, 2032+, AL6, and the profiles are INEMA’s hypotheses or readings. Only 2028 includes a third-party forecast, with the source’s name and the date.
 
 ## Sources
 
