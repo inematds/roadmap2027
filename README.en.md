@@ -28,6 +28,8 @@ Read the full guide, including the overview and step-by-step instructions, at **
 
 🎬 Video: https://www.youtube.com/watch?v=o1Z4W34C-PM
 
+🎬 Video: https://www.youtube.com/watch?v=ELQGlqniQbE
+
 ## 🛠️ Build from scratch
 
 Go from an empty folder to a working kit with the Claude Code or Codex prompts in **[PLAYBOOK.md](PLAYBOOK.md)**.

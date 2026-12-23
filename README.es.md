@@ -28,6 +28,8 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 
 🎬 Vídeo: https://www.youtube.com/watch?v=o1Z4W34C-PM
 
+🎬 Vídeo: https://www.youtube.com/watch?v=ELQGlqniQbE
+
 ## 🛠️ Construir desde cero
 
 De una carpeta vacía a un kit en funcionamiento, con los prompts para Claude Code o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.
