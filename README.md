@@ -34,6 +34,8 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/roadmap202
 
 🎬 Vídeo: https://www.youtube.com/watch?v=PewGsno91Ec
 
+🎬 Vídeo: https://www.youtube.com/watch?v=sK8ug6J_e2s
+
 ## 🛠️ Construir do zero
 
 Da pasta vazia ao kit funcionando, com os prompts para o Claude Code ou o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.

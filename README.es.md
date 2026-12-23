@@ -34,6 +34,8 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 
 🎬 Vídeo: https://www.youtube.com/watch?v=PewGsno91Ec
 
+🎬 Vídeo: https://www.youtube.com/watch?v=sK8ug6J_e2s
+
 ## 🛠️ Construir desde cero
 
 De una carpeta vacía a un kit en funcionamiento, con los prompts para Claude Code o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.
