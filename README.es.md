@@ -40,6 +40,26 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 
 De una carpeta vacía a un kit en funcionamiento, con los prompts para Claude Code o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.
 
+## Qué incluye el kit
+
+Este kit te ayuda a descubrir en qué año de la IA te quedaste, saber cuál es tu siguiente paso y ver qué se prevé para 2027, 2028, 2030 y después. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Prueba de las 7 preguntas](kit/roadmap.py)**: muestra tu año de la IA, cuántos pasos te faltan para llegar a diciembre de 2026 y cuál es el siguiente, con proyectos de INEMA para empezar.
+- **[Línea de tiempo de la IA (en portugués)](LINHA.md)**: muestra qué se le pedía a la IA en cada fase, de 2022 a diciembre de 2026, con fechas y fuentes, y la hipótesis para 2027.
+- **[Hacia dónde vamos](kit/dados.py)**: separa las predicciones de terceros, con autor y fecha, de las interpretaciones e hipótesis de INEMA para 2027, 2028, 2030 y 2032+.
+- **[Instrucción para tu IA](kit/roadmap.py)**: le pide a tu IA que te haga las 7 preguntas, te diga tu año y prepare un plan de 4 semanas para que avances una fase.
+- **[Entrenamiento 2027](kit/TREINO-2027.es.md)**: trae tres instrucciones para pegar en la IA: crear un juego con amigos, planear un trabajo largo y mostrar lo que hizo.
+
+**Lo que viene incluido**
+
+- **[Manual para construir desde cero (en portugués)](PLAYBOOK.md)**: enseña a rehacer el kit desde la carpeta vacía, con instrucciones listas para la IA que programa y una verificación en cada paso.
+- **[Pruebas automáticas](tests/test_kit.py)**: comprueban que las fases estén en orden, que cada hito tenga fecha y enlace a la fuente y que el cálculo de tu año salga bien.
+- **[Informe y mapa de INEMA](natal2026/)**: reúnen, en dos PDF en portugués, lo que INEMA construyó en 2026 y lo que propone para 2027, como plan y no como garantía.
+- **[Entrenamiento 2027 en tres idiomas](kit/)**: trae las mismas tres instrucciones del Entrenamiento 2027 en portugués, inglés y español, con un archivo para cada idioma.
+- **[Imágenes del proyecto](media/)**: ilustran el paso de la conversación a la acción, con una curva de 2022 a 2027 y una mano robótica sobre la tecla de ejecutar.
+
 ## El proceso de principio a fin
 
 | paso | qué | comando | quién |

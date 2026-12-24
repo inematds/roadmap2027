@@ -40,6 +40,26 @@ Read the full guide, including the overview and step-by-step instructions, at **
 
 Go from an empty folder to a working kit with the Claude Code or Codex prompts in **[PLAYBOOK.md](PLAYBOOK.md)**.
 
+## What’s in the kit
+
+This kit helps you find out which “AI year” you stopped at, learn what your next step is, and see what’s forecast for 2027, 2028, 2030, and beyond. Here’s what you get:
+
+**The main pieces**
+
+- **[7-Question Test](kit/roadmap.py)**: shows your “AI year,” how many stages you have left to reach December 2026, and which one comes next, with INEMA projects to get you started.
+- **[AI Timeline (in Portuguese)](LINHA.md)**: shows what people asked AI to do at each stage, from 2022 to December 2026, with dates and sources, plus the possibility for 2027.
+- **[Where We're Headed](kit/dados.py)**: separates third-party forecasts, with author and date, from INEMA's own readings and hypotheses for 2027, 2028, 2030, and 2032+.
+- **[Prompt for Your AI](kit/roadmap.py)**: asks your AI to go through the 7 questions, tell you your year, and make a 4-week plan to help you move up one stage.
+- **[2027 Training](kit/TREINO-2027.en.md)**: includes three prompts to paste into your AI: create a game with friends, plan a long project, and show what it did.
+
+**What comes with it**
+
+- **[Build-from-Scratch Manual (in Portuguese)](PLAYBOOK.md)**: teaches you to rebuild the kit starting from an empty folder, with ready-made prompts for your coding AI and a check at every step.
+- **[Automated Tests](tests/test_kit.py)**: check that the stages are in order, that every milestone has a date and a source link, and that your year is calculated correctly.
+- **[INEMA Report and Map](natal2026/)**: bring together, in two PDFs in Portuguese, what INEMA built in 2026 and what it proposes for 2027, as a plan and not a guarantee.
+- **[2027 Training in Three Languages](kit/)**: includes the same three 2027 Training prompts in Portuguese, English, and Spanish, with one file for each language.
+- **[Project Images](media/)**: illustrate the shift from conversation to action, with a curve from 2022 to 2027 and a robotic hand on the run key.
+
 ## The process from start to finish
 
 | Step | What to do | Command | Who |

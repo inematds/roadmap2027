@@ -40,6 +40,26 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/roadmap202
 
 Da pasta vazia ao kit funcionando, com os prompts para o Claude Code ou o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.
 
+## O que vem no kit
+
+Este kit serve para você descobrir em que ano da IA parou, saber qual é o seu próximo passo e ver o que se prevê para 2027, 2028, 2030 e depois. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Teste das 7 perguntas](kit/roadmap.py)**: mostra o seu ano da IA, quantos passos faltam até dezembro de 2026 e qual é o próximo, com projetos do INEMA para começar.
+- **[Linha do tempo da IA](LINHA.md)**: mostra o que se pedia à IA em cada fase, de 2022 a dezembro de 2026, com datas e fontes, e a hipótese para 2027.
+- **[Para onde vamos](kit/dados.py)**: separa previsões de terceiros, com autor e data, das leituras e hipóteses do INEMA para 2027, 2028, 2030 e 2032+.
+- **[Pedido para a sua IA](kit/roadmap.py)**: pede que a sua IA faça as 7 perguntas, diga o seu ano e monte um plano de 4 semanas para subir uma fase.
+- **[Treino 2027](kit/TREINO-2027.md)**: traz três pedidos para colar na IA: criar um jogo com amigos, planejar um trabalho longo e mostrar o que ela fez.
+
+**O que vem junto**
+
+- **[Manual para construir do zero](PLAYBOOK.md)**: ensina a refazer o kit desde a pasta vazia, com pedidos prontos para a IA que programa e uma conferência em cada passo.
+- **[Testes automáticos](tests/test_kit.py)**: conferem se as fases estão em ordem, se cada marco tem data e link de fonte e se a conta do seu ano sai certa.
+- **[Relatório e mapa do INEMA](natal2026/)**: reúnem, em dois PDFs em português, o que o INEMA construiu em 2026 e o que propõe para 2027, como plano e não garantia.
+- **[Treino 2027 em três idiomas](kit/)**: traz os mesmos três pedidos do Treino 2027 em português, inglês e espanhol, um arquivo para cada idioma.
+- **[Imagens do projeto](media/)**: ilustram a passagem da conversa à ação, com uma curva de 2022 a 2027 e uma mão robótica na tecla de executar.
+
 ## O processo, do início ao fim
 
 | passo | o quê | comando | quem |
