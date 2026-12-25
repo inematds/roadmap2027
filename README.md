@@ -40,6 +40,13 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/roadmap202
 
 Da pasta vazia ao kit funcionando, com os prompts para o Claude Code ou o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.
 
+## Quanto custa
+
+O guia, o teste das 7 perguntas e o kit são gratuitos, sem cadastro. Só entra custo se você colar os pedidos numa IA: aí vale o limite do plano que você já usa. O kit não cobra por uso. Para planos de IA, confira o preço no site oficial.
+
+- **🧠 IA:** Faz as 7 perguntas na conversa, monta o plano de 4 semanas e executa os pedidos do Treino 2027. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O teste das 7 perguntas, a linha do tempo e as previsões rodam na página ou no terminal, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você descobrir em que ano da IA parou, saber qual é o seu próximo passo e ver o que se prevê para 2027, 2028, 2030 e depois. Para isso, você recebe:

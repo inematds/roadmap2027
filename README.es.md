@@ -40,6 +40,13 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 
 De una carpeta vacía a un kit en funcionamiento, con los prompts para Claude Code o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.
 
+## Cuánto cuesta
+
+La guía, la prueba de las 7 preguntas y el kit son gratuitos, sin registrarte. Solo hay costo si pegas las instrucciones en una IA: ahí aplica el límite del plan que ya usas. El kit no cobra por uso. Para los planes de IA, consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Hace las 7 preguntas en la conversación, arma el plan de 4 semanas y ejecuta las instrucciones del Entrenamiento 2027. Gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** La prueba de las 7 preguntas, la línea de tiempo y las predicciones funcionan en la página o en la terminal, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a descubrir en qué año de la IA te quedaste, saber cuál es tu siguiente paso y ver qué se prevé para 2027, 2028, 2030 y después. Para eso, recibes lo siguiente:

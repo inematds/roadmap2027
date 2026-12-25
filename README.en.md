@@ -40,6 +40,13 @@ Read the full guide, including the overview and step-by-step instructions, at **
 
 Go from an empty folder to a working kit with the Claude Code or Codex prompts in **[PLAYBOOK.md](PLAYBOOK.md)**.
 
+## How much it costs
+
+The guide, the 7-question test, and the kit are free, with no sign-up. The only cost comes if you paste the prompts into an AI: then your current plan's limit applies. The kit doesn't charge for usage. For AI plans, check the pricing on the official website.
+
+- **🧠 AI:** Asks the 7 questions in the chat, builds your 4-week plan, and runs the 2027 Training prompts. Uses your plan's limit.
+- **⚙️ Software, no AI:** The 7-question test, the timeline, and the forecasts run on the page or in the terminal, without using any AI.
+
 ## What’s in the kit
 
 This kit helps you find out which “AI year” you stopped at, learn what your next step is, and see what’s forecast for 2027, 2028, 2030, and beyond. Here’s what you get:
